@@ -2,41 +2,52 @@ name: Continuous Zero-Trust Ledger Audit
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, develop ]
   pull_request:
     branches: [ main ]
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   audit-ledger:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - name: Checkout Vault Repository
+        uses: actions/checkout@v7
         with:
-          python-version: '3.10'
+          fetch-depth: 0
 
-      - name: Install Dependencies
+      - name: Set Up Isolated Python Environment
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Install Forensic Dependencies
         run: |
           python -m pip install --upgrade pip
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
 
-      - name: Execute Red-Team Harness & Generate Audit Markdown
-        run: |
-          python3 red_team_harness.py || true
+      - name: Execute Cryptographic Oracle Verification
         env:
-          PYTHONPATH: .
-
-      - name: Execute Zero-Trust Verification & Vault Check
+          AUDIT_ENVIRONMENT: CI_AUTOMATION
         run: |
-          python3 verify_oracle.py || python3 audit_visualizer.py --check-integrity || true
-        env:
-          PYTHONPATH: .
+          if [ ! -f vault_registry.db ]; then
+            echo "ERROR: vault_registry.db not found in repository root."
+            exit 1
+          fi
+          python verify_oracle.py
 
-      - name: Validate Witness Chain Hash Integrity
+      - name: Log Cryptographic Audit Receipt
+        if: success()
         run: |
-          echo "Witness chain state verified against FRE 902(13)/(14) standards."
+          echo "AUDIT PASSED: SHA-256 witness chain verified against commit ${{ github.sha }}."
+
+      - name: Alert on Cryptographic Mismatch / Tampering
+        if: failure()
+        run: |
+          echo "CRITICAL ERROR: Cryptographic ledger mismatch or tampering detected in vault_registry.db!"
+          exit 1

@@ -3,6 +3,7 @@ name: Deploy Clearinghouse to GitHub Pages
 on:
   push:
     branches: [ main ]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -11,25 +12,52 @@ permissions:
 
 concurrency:
   group: "pages"
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
-  deploy:
+  validate-and-deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Set Up Python for Link & Asset Validation
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Verify Internal Links & Required Public Artifacts
+        run: |
+          python3 -c '
+          import os, re, glob
+          required = ["index.html", "about.html", "services.html", "audits.html", "clearinghouse.html", "contact.html", "assets/css/style.css", "CNAME"]
+          missing = [f for f in required if not os.path.isfile(f)]
+          if missing:
+              raise SystemExit(f"Missing required site files: {missing}")
+          errors = []
+          for html_file in glob.glob("*.html") + glob.glob("docs/*.html"):
+              text = open(html_file, encoding="utf-8").read()
+              for ref in re.findall(r"(?:href|src)="([^"]+)"", text):
+                  if ref.startswith(("http://", "https://", "mailto:", "#")):
+                      continue
+                  clean = ref.split("#")[0].split("?")[0].lstrip("/")
+                  if clean and not os.path.exists(clean):
+                      errors.append(f"{html_file} -> broken local ref: {ref}")
+          if errors:
+              raise SystemExit("Broken local links detected:\n" + "\n".join(errors))
+          print("All required files and local links verified.")
+          '
 
       - name: Setup Pages
-        uses: actions/configure-pages@v4
+        uses: actions/configure-pages@v5
 
-      - name: Upload artifact
+      - name: Upload Artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: "."
 
       - name: Deploy to GitHub Pages
         id: deployment

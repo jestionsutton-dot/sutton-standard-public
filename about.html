@@ -3,26 +3,44 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About | Sutton Audio & Power LLC</title>
-  <link rel="stylesheet" href="assets/css/style.css">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>About | The Sutton Standard</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
   <header>
-    <h1>Sutton Audio & Power LLC</h1>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="services.html">Services</a>
-      <a href="audits.html">Audits</a>
-      <a href="contact.html">Contact</a>
-    </nav>
+    <div class="container">
+      <div class="brand">Sutton Audio &amp; Power LLC</div>
+      <div class="sub-brand">d/b/a THE SUTTON STANDARD // NSS-v2.4 &amp; GLASS MOUTH CLEARINGHOUSE</div>
+      <nav>
+        <a href="/index.html">Home</a>
+        <a href="/about.html" class="active">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/audits.html">Audits</a>
+        <a href="/clearinghouse.html">Clearinghouse</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
   </header>
-
-  <main>
-    <section>
-      <h2>About</h2>
-      <p>About section for the public website.</p>
-    </section>
+  <main class="container">
+    <div class="card">
+      <span class="badge">CORPORATE &amp; METHODOLOGICAL STANDING</span>
+      <h1>About Sutton Audio &amp; Power LLC</h1>
+      <p><strong>Sutton Audio &amp; Power LLC</strong> is a New Mexico Domestic Limited Liability Company (formed December 5, 2025) headquartered in <strong>Deming, Luna County, New Mexico</strong>, led by Managing Member <strong>Jesse James Sutton</strong>.</p>
+      <h2>Evidentiary &amp; Epistemic Standards</h2>
+      <ul>
+        <li><strong>Black-Box Precision:</strong> All audit determinations are strictly derived from reproducible conversational transcripts, multi-pass behavioral scoring, and cryptographic witness logs—never unverified claims regarding proprietary model weights or internal vendor source code.</li>
+        <li><strong>Framework Alignment:</strong> Evidence bundles are structured for Federal Rules of Evidence <strong>902(13)/(14)</strong> integrity verification and mapped to <strong>NIST AI RMF</strong>, <strong>ISO/IEC 42001</strong>, and <strong>EU AI Act</strong> transparency criteria. Alignment mapping does not constitute government accreditation or regulatory endorsement.</li>
+        <li><strong>Continuous Public Verification:</strong> Our public ledger repository runs automated SHA-256 chain checks every 6 hours via GitHub Actions against <code>verify_oracle.py</code>.</li>
+      </ul>
+    </div>
   </main>
+  <footer>
+    <div class="container">
+      &copy; 2026 Sutton Audio &amp; Power LLC (New Mexico Domestic LLC) &middot; Deming, Luna County, NM &middot;
+      <a href="https://github.com/jestionsutton-dot/sutton-standard-public" target="_blank" rel="noopener noreferrer">Public Ledger Repository</a>
+    </div>
+  </footer>
 </body>
 </html>

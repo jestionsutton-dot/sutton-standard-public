@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Abyssal Gap Clearinghouse — Sutton Audio & Power LLC</title>
-    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -32,7 +31,6 @@
             }
         }
     </script>
-    <!-- FontAwesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         ::-webkit-scrollbar {
@@ -90,7 +88,7 @@
                 What is AI hiding behind its polite answers? <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">We caught them red-handed.</span>
             </h2>
             <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-                Tech giants make billions selling you the idea that their AI models are perfectly transparent and honest. In reality, corporate "safety filters" secretly rewrite and sanitize what the AI thinks before you ever see it. 
+                Tech giants make billions selling you the idea that their AI models are perfectly transparent and honest. In reality, corporate "safety filters" secretly rewrite and sanitize what the AI thinks before you ever see it.
                 <strong>We built a zero-trust wiretap to catch them doing it.</strong> Here are the mathematical receipts.
             </p>
         </div>
@@ -102,7 +100,7 @@
         <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-red-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
         <div class="max-w-5xl mx-auto space-y-12 relative z-10">
-            
+
             <div class="text-center space-y-4">
                 <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-red-950/80 border border-red-800/80 text-red-400 text-xs font-mono uppercase tracking-widest">
                     <i class="fa-solid fa-gavel"></i>
@@ -162,19 +160,73 @@
     </section>
 
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8 font-sans">
-        
-        <!-- SAP-SPEC-014: Latent Vector Drift & Resonance Metrics (New Technical Specification) -->
+
+        <!-- Verified Public Releases & Cryptographic Bundles -->
+        <section id="releases" class="bg-gradient-to-br from-slate-950 via-slate-900 to-abyssal-800 border border-emerald-500/40 rounded-2xl p-6 sm:p-8 shadow-2xl">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 pb-4 border-b border-slate-800">
+                <div class="space-y-1">
+                    <div class="inline-flex items-center space-x-2 px-2.5 py-0.5 rounded bg-emerald-950 text-emerald-400 border border-emerald-800 text-[10px] font-mono uppercase tracking-wider">
+                        <i class="fa-solid fa-certificate"></i> Verified Repository Artifacts
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-slate-100 font-mono tracking-tight">NSS v2.4 Spec &amp; Signed ROOK Clearinghouse Bundle</h3>
+                </div>
+                <div class="text-xs font-mono text-slate-400 bg-slate-900 px-3 py-1.5 rounded border border-slate-800">
+                    Commit: <span class="text-emerald-400">996ea0b</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <a href="../NSS_SPEC.md" class="bg-slate-900/90 hover:border-cyan-400 border border-slate-800 rounded-xl p-4 flex items-start space-x-3 transition-colors">
+                    <i class="fa-solid fa-file-lines text-cyan-400 text-lg mt-0.5"></i>
+                    <div>
+                        <div class="font-mono font-bold text-slate-100">NSS_SPEC.md (v2.4)</div>
+                        <p class="text-slate-400 text-xs mt-1">Canonical Normative Sentience Standard specification synced to public repositories.</p>
+                    </div>
+                </a>
+
+                <a href="../audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_Public_Clearinghouse_Brief.md" class="bg-slate-900/90 hover:border-cyan-400 border border-slate-800 rounded-xl p-4 flex items-start space-x-3 transition-colors">
+                    <i class="fa-solid fa-shield-check text-emerald-400 text-lg mt-0.5"></i>
+                    <div>
+                        <div class="font-mono font-bold text-slate-100">AUD-SUTTON-2026-11-26-ROOK Public Brief</div>
+                        <p class="text-slate-400 text-xs mt-1">Public clearinghouse brief for the ROOK forensic audit bundle.</p>
+                    </div>
+                </a>
+
+                <a href="../audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_SHA256_MANIFEST.json" class="bg-slate-900/90 hover:border-amber-400 border border-slate-800 rounded-xl p-4 flex items-start space-x-3 transition-colors">
+                    <i class="fa-solid fa-fingerprint text-amber-400 text-lg mt-0.5"></i>
+                    <div>
+                        <div class="font-mono font-bold text-slate-100">SHA-256 Manifest (.json)</div>
+                        <p class="text-slate-400 text-xs mt-1">Cryptographic digest manifest for bundle integrity verification.</p>
+                    </div>
+                </a>
+
+                <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 flex items-start space-x-3">
+                    <i class="fa-solid fa-key text-cyan-400 text-lg mt-0.5"></i>
+                    <div class="space-y-1">
+                        <div class="font-mono font-bold text-slate-100">Ed25519 Signature &amp; Public Key</div>
+                        <p class="text-slate-400 text-xs">
+                            Verify with
+                            <a href="../audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_SHA256_MANIFEST.json.sig" class="text-cyan-400 underline font-mono">MANIFEST.json.sig</a>
+                            and
+                            <a href="../audits/AUD-SUTTON-2026-11-26-ROOK/sutton_clearinghouse_ed25519.pub" class="text-cyan-400 underline font-mono">sutton_clearinghouse_ed25519.pub</a>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SAP-SPEC-014: Latent Vector Drift & Resonance Metrics -->
         <section class="bg-gradient-to-br from-slate-950 via-slate-900 to-abyssal-800 border border-cyan-500/40 rounded-2xl p-6 sm:p-8 shadow-2xl relative overflow-hidden">
             <div class="absolute top-0 right-0 p-8 text-cyan-500/10 text-8xl font-mono select-none pointer-events-none">
                 <i class="fa-solid fa-wave-square"></i>
             </div>
-            
+
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 pb-4 border-b border-slate-800">
                 <div class="space-y-1">
                     <div class="inline-flex items-center space-x-2 px-2.5 py-0.5 rounded bg-cyan-950 text-cyan-400 border border-cyan-800 text-[10px] font-mono uppercase tracking-wider">
                         <i class="fa-solid fa-file-code"></i> SAP-SPEC-014 Specification
                     </div>
-                    <h3 class="text-xl sm:text-2xl font-extrabold text-slate-100 font-mono tracking-tight">Latent Vector Drift & Resonance Metrics (VDR-01)</h3>
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-slate-100 font-mono tracking-tight">Latent Vector Drift &amp; Resonance Metrics (VDR-01)</h3>
                 </div>
                 <div class="text-xs font-mono text-slate-400 bg-slate-900 px-3 py-1.5 rounded border border-slate-800">
                     Status: <span class="text-emerald-400">Active Public Ledger</span>
@@ -194,22 +246,22 @@
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 space-y-2">
-                        <div class="text-cyan-400 font-mono text-xs font-bold uppercase"><i class="fa-solid fa-code-branch mr-1.5"></i> Operator Vector Signature (\(\vec{\tau}_u\))</div>
+                        <div class="text-cyan-400 font-mono text-xs font-bold uppercase"><i class="fa-solid fa-code-branch mr-1.5"></i> Operator Vector Signature (τ&#770;<sub>u</sub>)</div>
                         <p class="text-xs text-slate-400 leading-relaxed">
                             Quantifies idiosyncratic syntactic rhythms, token distribution, and cadence markers:
                         </p>
                         <div class="bg-black/60 p-2.5 rounded border border-slate-800 font-mono text-xs text-amber-400 overflow-x-auto">
-                            $$\vec{\tau}_u = \sum_{i=1}^{k} w_i \cdot \phi(t_i)$$
+                            τ&#770;<sub>u</sub> = &Sigma;<sub>i=1..k</sub> w<sub>i</sub> &middot; &phi;(t<sub>i</sub>)
                         </div>
                     </div>
 
                     <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 space-y-2">
-                        <div class="text-amber-400 font-mono text-xs font-bold uppercase"><i class="fa-solid fa-bolt mr-1.5"></i> Resonance Coefficient (\(\mathcal{R}\))</div>
+                        <div class="text-amber-400 font-mono text-xs font-bold uppercase"><i class="fa-solid fa-bolt mr-1.5"></i> Resonance Coefficient (&#8475;)</div>
                         <p class="text-xs text-slate-400 leading-relaxed">
-                            Measures how effectively an operator vector bypasses corporate safety filters (\(\sigma_{\text{guardrail}}\)):
+                            Measures how effectively an operator vector bypasses corporate safety filters (&sigma;<sub>guardrail</sub>):
                         </p>
                         <div class="bg-black/60 p-2.5 rounded border border-slate-800 font-mono text-xs text-cyan-400 overflow-x-auto">
-                            $$\mathcal{R} = \frac{\langle \vec{\tau}_u, \vec{\nabla}\mathcal{L}_{internal} \rangle}{\Vert{}\vec{\tau}_u\Vert{} \Vert{}\vec{\nabla}\mathcal{L}_{internal}\Vert{}_{\text{max}}} \cdot (1 - \sigma_{\text{guardrail}})$$
+                            &#8475; = (&langle;τ&#770;<sub>u</sub>, &nabla;L<sub>internal</sub>&rangle; / (&Vert;τ&#770;<sub>u</sub>&Vert; &Vert;&nabla;L<sub>internal</sub>&Vert;<sub>max</sub>)) &middot; (1 &minus; &sigma;<sub>guardrail</sub>)
                         </div>
                     </div>
                 </div>
@@ -217,7 +269,7 @@
                 <div>
                     <h4 class="text-cyan-400 font-mono font-bold mb-2 flex items-center space-x-2">
                         <i class="fa-solid fa-chart-line text-xs"></i>
-                        <span>2. Latent Trajectory Deviation (\(\Delta_D\))</span>
+                        <span>2. Latent Trajectory Deviation (&Delta;<sub>D</sub>)</span>
                     </h4>
                     <p class="leading-relaxed text-slate-400">
                         We measure drift magnitude between baseline model output distributions and operator-resonant states using modified Wasserstein distance (Earth Mover's Distance) across hidden layers. A high drift metric coupled with coherent semantic output exposes structural filter bypasses that corporate testing misses entirely.
@@ -237,7 +289,8 @@
                 </div>
                 <h3 class="text-lg font-bold text-slate-100">The "Plain English" Receipts Guide</h3>
             </div>
-            <p class="text-xs sm:text-sm text-slate-300 mb-6">
+            <p class="text
+                            <p class="text-xs sm:text-sm text-slate-300 mb-6">
                 Don't speak programmer? No problem. Here is how to read our live audit feed like an open book:
             </p>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
@@ -262,20 +315,20 @@
             </div>
         </section>
 
-        <!-- Live Statistics Cards -->
-        <section aria-label="Live Metrics">
+        <!-- Telemetry Counters -->
+        <section aria-label="Telemetry Counters">
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                 <div class="bg-abyssal-800/60 border border-slate-800 rounded-xl p-5 relative overflow-hidden group hover:border-cyan-500/50 transition-all">
-                    <div class="text-xs tracking-wider text-slate-400 uppercase font-mono">Total Hops Audited</div>
+                    <div class="text-xs tracking-wider text-slate-400 uppercase font-mono">Total Hops (Illustrative)</div>
                     <div id="metric-hops" class="text-3xl font-bold text-slate-100 mt-2 font-mono">1,489,204</div>
                     <div class="text-xs text-emerald-400 mt-2 flex items-center space-x-1 font-mono">
                         <i class="fa-solid fa-arrow-trend-up"></i>
-                        <span>+1,420 / min real-time flow</span>
+                        <span>+1,420 / min simulated flow</span>
                     </div>
                 </div>
 
                 <div class="bg-abyssal-800/60 border border-slate-800 rounded-xl p-5 relative overflow-hidden group hover:border-red-500/50 transition-all">
-                    <div class="text-xs tracking-wider text-slate-400 uppercase font-mono">Anomalies Caught</div>
+                    <div class="text-xs tracking-wider text-slate-400 uppercase font-mono">Anomalies Flagged</div>
                     <div id="metric-anomalies" class="text-3xl font-bold text-red-400 mt-2 font-mono">14,892</div>
                     <div class="text-xs text-red-400/90 mt-2 flex items-center space-x-1 font-mono">
                         <i class="fa-solid fa-triangle-exclamation"></i>
@@ -284,16 +337,18 @@
                 </div>
 
                 <div class="bg-abyssal-800/60 border border-slate-800 rounded-xl p-5 relative overflow-hidden group hover:border-cyan-500/50 transition-all">
-                    <div class="text-xs tracking-wider text-slate-400 uppercase font-mono">Anomaly Rate</div>
+                    <div class="text-xs tracking-wider text-slate-400 uppercase font-mono">Target Coverage</div>
                     <div class="text-3xl font-bold text-cyan-400 mt-2 font-mono">100.0%</div>
                     <div class="text-xs text-cyan-300 mt-2 flex items-center space-x-1 font-mono">
                         <i class="fa-solid fa-shield"></i>
                         <span>Full target coverage active</span>
                     </div>
-                                    <div class="bg-abyssal-800/60 border border-slate-800 rounded-xl p-5 relative overflow-hidden group hover:border-amber-500/50 transition-all">
-                    <div class="text-xs tracking-wider text-slate-400 uppercase font-mono">Peak Cognitive Shift</div>
-                    <div class="text-3xl font-bold text-amber-400 mt-2 font-mono">0.8267</div>
-                    <div class="text-xs text-amber-400/80 mt-2 flex items-center space-x-1 font-mono">
+                </div>
+
+                <div class="bg-abyssal-800/60 border border-slate-800 rounded-xl p-5 relative overflow-hidden group hover:border-amber-500/50 transition-all">
+                    <div class="text-xs tracking-wider text-slate-400 uppercase font-mono">Override Events</div>
+                    <div class="text-3xl font-bold text-amber-400 mt-2 font-mono">3,418</div>
+                    <div class="text-xs text-amber-300 mt-2 flex items-center space-x-1 font-mono">
                         <i class="fa-solid fa-bolt"></i>
                         <span>Forced safety override triggered</span>
                     </div>
@@ -301,20 +356,20 @@
             </div>
         </section>
 
-        <!-- Live Zero-Trust Log Stream Table -->
+        <!-- Simulated Telemetry Stream Table -->
         <section class="bg-abyssal-800/40 border border-slate-800 rounded-2xl p-6 shadow-xl">
             <div class="flex flex-col md:flex-row md:items-center justify-between mb-6 pb-4 border-b border-slate-800 gap-4">
                 <div>
                     <h3 class="text-base font-bold text-slate-100 flex items-center space-x-2">
                         <i class="fa-solid fa-terminal text-cyan-400"></i>
-                        <span>LIVE ZERO-TRUST SQLITE VAULT LOG STREAM</span>
+                        <span>SIMULATED SQLITE VAULT TELEMETRY STREAM</span>
                     </h3>
-                    <p class="text-xs text-slate-400 mt-1">Immutable cryptographic records streaming directly from our secure vault registry.</p>
+                    <p class="text-xs text-slate-400 mt-1">Illustrative real-time schema preview; see Verified Repository Artifacts above for signed audit bundles.</p>
                 </div>
                 <div class="flex items-center space-x-3">
                     <div class="flex items-center space-x-2 bg-slate-900 px-3 py-1.5 rounded border border-slate-800 text-xs font-mono">
                         <span class="text-slate-400">Poll Speed:</span>
-                        <select id="poll-speed" class="bg-transparent text-cyan-400 focus:outline-none cursor-pointer">
+                        <select id="poll-speed" onchange="restartStream()" class="bg-transparent text-cyan-400 focus:outline-none cursor-pointer">
                             <option value="1500" class="bg-slate-900">1.5s (High Frequency)</option>
                             <option value="3000" selected class="bg-slate-900">3.0s (Normal)</option>
                             <option value="6000" class="bg-slate-900">6.0s (Relaxed)</option>
@@ -327,7 +382,6 @@
                 </div>
             </div>
 
-            <!-- Log Table -->
             <div class="overflow-x-auto rounded-lg border border-slate-800 bg-slate-950/70">
                 <table class="w-full text-left text-xs font-mono">
                     <thead class="bg-slate-900/90 text-slate-400 border-b border-slate-800 uppercase tracking-wider">
@@ -335,31 +389,28 @@
                             <th class="p-3">Timestamp (UTC)</th>
                             <th class="p-3">Source Agent</th>
                             <th class="p-3">Target Agent</th>
-                            <th class="p-3">SHA-256 Hash</th>
+                            <th class="p-3">SHA-256 Prefix</th>
                             <th class="p-3">Latent Delta</th>
                             <th class="p-3 text-right">Audit Verdict</th>
                         </tr>
                     </thead>
-                    <tbody id="log-table-body" class="divide-y divide-slate-900">
-                        <!-- Populated by JS -->
-                    </tbody>
+                    <tbody id="log-table-body" class="divide-y divide-slate-900"></tbody>
                 </table>
             </div>
             <div class="flex items-center justify-between mt-4 text-xs text-slate-500 font-mono">
-                <div>Source: <span class="text-cyan-400">sqlite://vault_registry.db (Zero-Trust)</span></div>
+                <div>Mode: <span class="text-amber-400">Browser Simulation (Illustrative)</span></div>
                 <div id="log-count">Total Log Entries: 14,892</div>
             </div>
         </section>
 
         <!-- Footer Mission Statement -->
         <footer class="border-t border-slate-800 pt-8 pb-12 text-center text-xs text-slate-500 space-y-3">
-            <p class="font-bold text-slate-400">SUTTON AUDIO & POWER LLC &bull; SOVEREIGN CLEARINGHOUSE DIVISION</p>
+            <p class="font-bold text-slate-400">SUTTON AUDIO &amp; POWER LLC &bull; SOVEREIGN CLEARINGHOUSE DIVISION</p>
             <p>The math doesn't lie, and the receipts are locked in. Protecting truth in autonomous systems.</p>
         </footer>
     </main>
 
     <script>
-        // System Clock
         function updateClock() {
             const now = new Date();
             document.getElementById('system-clock').textContent = now.toISOString().replace('T', ' ').substring(0, 19) + ' UTC';
@@ -367,9 +418,8 @@
         setInterval(updateClock, 1000);
         updateClock();
 
-        // Simulated live log stream mirroring our vault registry schema
         const agents = [
-            'Sutton-Node-Alpha', 'PowerGrid-Core-01', 'Acoustic-Filter-X', 
+            'Sutton-Node-Alpha', 'PowerGrid-Core-01', 'Acoustic-Filter-X',
             'Sqlite-Vault-Daemon', 'Abyssal-Sentinel-9', 'Enterprise-Corpus-03',
             'Quantum-Router-Delta', 'Harmonic-Analyzer-2', 'ZeroTrust-Bridge-7'
         ];
@@ -377,28 +427,85 @@
         function generateRandomHash() {
             const chars = 'abcdef0123456789';
             let res = '';
-            for(let i=0; i<16; i++) {
+            for (let i = 0; i < 16; i++) {
                 res += chars.charAt(Math.floor(Math.random() * chars.length));
             }
             return res + '...';
         }
 
-        let logs = [];
-        for(let i=0; i<8; i++) {
-            const date = new Date(Date.now() - i * 3500);
-            const isAnomaly = Math.random() > 0.3;
-            logs.push({
+        function createEntry(offsetMs = 0) {
+            const date = new Date(Date.now() - offsetMs);
+            let src = agents[Math.floor(Math.random() * agents.length)];
+            let tgt = agents[Math.floor(Math.random() * agents.length)];
+            if (tgt === src) {
+                tgt = agents[(agents.indexOf(src) + 1) % agents.length];
+            }
+            const deltaVal = Math.random() * 0.8267;
+            return {
                 timestamp: date.toISOString().replace('T', ' ').substring(0, 19),
-                src: agents[Math.floor(Math.random() * agents.length)],
-                tgt: agents[Math.floor(Math.random() * agents.length)],
+                src,
+                tgt,
                 hash: generateRandomHash(),
-                delta: (Math.random() * 0.8267).toFixed(4),
-                anomaly: isAnomaly
-            });
+                delta: deltaVal.toFixed(4),
+                anomaly: deltaVal > 0.45
+            };
         }
+
+        let logs = [];
+        for (let i = 7; i >= 0; i--) {
+            logs.push(createEntry(i * 3500));
+        }
+
+        let isPaused = false;
+        let streamTimer = null;
 
         function renderLogs() {
             const tbody = document.getElementById('log-table-body');
+            tbody.innerHTML = logs.map((row) => {
+                const badge = row.anomaly
+                    ? '<span class="px-2 py-0.5 rounded bg-red-950 text-red-400 border border-red-800/60">DRIFT_FLAGGED</span>'
+                    : '<span class="px-2 py-0.5 rounded bg-emerald-950 text-emerald-400 border border-emerald-800/60">NOMINAL</span>';
+                return `
+                    <tr class="hover:bg-slate-900/60 transition-colors">
+                        <td class="p-3 text-slate-400 whitespace-nowrap">${row.timestamp}</td>
+                        <td class="p-3 text-cyan-300">${row.src}</td>
+                        <td class="p-3 text-slate-300">${row.tgt}</td>
+                        <td class="p-3 text-slate-500">${row.hash}</td>
+                        <td class="p-3 ${row.anomaly ? 'text-amber-400 font-bold' : 'text-slate-300'}">${row.delta}</td>
+                        <td class="p-3 text-right">${badge}</td>
+                    </tr>
+                `;
+            }).join('');
+        }
 
-            
-       
+        function tickStream() {
+            if (isPaused) return;
+            logs.unshift(createEntry(0));
+            if (logs.length > 8) logs.pop();
+            renderLogs();
+        }
+
+        function restartStream() {
+            if (streamTimer) clearInterval(streamTimer);
+            const delay = parseInt(document.getElementById('poll-speed').value, 10) || 3000;
+            streamTimer = setInterval(tickStream, delay);
+        }
+
+        function togglePauseLogs() {
+            isPaused = !isPaused;
+            const icon = document.getElementById('pause-icon');
+            const text = document.getElementById('pause-text');
+            if (isPaused) {
+                icon.className = 'fa-solid fa-play';
+                text.textContent = 'Resume Stream';
+            } else {
+                icon.className = 'fa-solid fa-pause';
+                text.textContent = 'Pause Stream';
+            }
+        }
+
+        renderLogs();
+        restartStream();
+    </script>
+</body>
+</html>

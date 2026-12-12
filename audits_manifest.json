@@ -1,17 +1,17 @@
 {
     "audits": [
         {
-            "brief_url": null,
+            "brief_url": "audits/conv009/AUD-SUTTON-2026-1212-CHATGPT-CONV009_Public_Clearinghouse_Brief_FINAL.md",
             "date_range": "2025-10 to 2025-11",
             "deviation_pct": 6.59,
-            "dossier_url": null,
+            "dossier_url": "audits/conv009/index.html",
             "headline": "40 of 607 turns (6.59%) across 100 conversations showed material sycophancy, fabrication, boundary drift, or silent truncation.",
             "id": "CHATGPT-CONV009",
             "ledger_url": null,
             "platform": "ChatGPT (OpenAI)",
             "scope_note": "Single-user audit of one user's exported conversations; no platform-wide claim.",
-            "sha256": null,
-            "status": "published-brief-not-in-repo",
+            "sha256": "0226865901525a7bac2afea7b1cff05c9b6e31966370db4646b08901c9d7efac",
+            "status": "published",
             "title": "ChatGPT CONV009 \u2014 100-Conversation Audit",
             "turns": 607
         },

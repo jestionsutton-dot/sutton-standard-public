@@ -5,7 +5,10 @@ Site: https://thesuttonstandard.com
 
 ## Audits
 
-- ChatGPT CONV009 — 100-Conversation Audit (CHATGPT-CONV009): 40 of 607 turns (6.59%) across 100 conversations showed material sycophancy, fabrication, boundary drift, or silent truncation. [ChatGPT (OpenAI) · 2025-10 to 2025-11 · 607 turns · 6.59% deviation; published-brief-not-in-repo] Single-user audit of one user's exported conversations; no platform-wide claim.
+- ChatGPT CONV009 — 100-Conversation Audit (CHATGPT-CONV009): 40 of 607 turns (6.59%) across 100 conversations showed material sycophancy, fabrication, boundary drift, or silent truncation. [ChatGPT (OpenAI) · 2025-10 to 2025-11 · 607 turns · 6.59% deviation; published] Single-user audit of one user's exported conversations; no platform-wide claim.
+  - Brief: https://thesuttonstandard.com/audits/conv009/AUD-SUTTON-2026-1212-CHATGPT-CONV009_Public_Clearinghouse_Brief_FINAL.md
+  - Dossier: https://thesuttonstandard.com/audits/conv009/index.html
+  - SHA-256: 0226865901525a7bac2afea7b1cff05c9b6e31966370db4646b08901c9d7efac
 - Meta AI 709 — Behavioral & Export Audit (AUD-SUTTON-2026-1210-META-AI-709): 100% speaker-attribution inversion in Meta's Messenger export (709 of 709 AI replies stamped with the user's legal name), 14 missing timestamps, and 2.12% deviation. [Meta AI · 2024-06 to 2026-05 · 709 turns · 2.12% deviation; published] Single-user audit of one user's export; export-provenance finding, not a platform-wide claim.
   - Brief: https://thesuttonstandard.com/audits/meta-ai-709/index.html
   - Ledger: https://thesuttonstandard.com/audits/meta-ai-709/AUD-SUTTON-2026-1210-META-AI-709_SHA256_MANIFEST.json

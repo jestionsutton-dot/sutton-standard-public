@@ -344,3 +344,69 @@ footer {
   h1, h2, h3, h4, strong, .brand { color: #111; }
   a { color: #111; }
 }
+
+/* ---------- Sore-thumb accents (additive; no class above changed) ----------
+   Deliberately conspicuous framing blocks: the record, the covenant, and
+   the inevitability posture. Local CSS only, no external references. */
+
+.hero-sore-thumb {
+  border-color: rgba(251, 191, 36, 0.45);
+  border-left: 6px solid var(--amber);
+  background:
+    linear-gradient(150deg, rgba(251, 191, 36, 0.08), rgba(56, 189, 248, 0.05) 55%),
+    var(--surface);
+}
+.hero-sore-thumb h1 { letter-spacing: -0.015em; }
+
+.inevitability-banner {
+  border: 1px solid rgba(74, 222, 128, 0.4);
+  border-left: 6px solid var(--green);
+  border-radius: var(--radius-sm);
+  background:
+    linear-gradient(120deg, rgba(74, 222, 128, 0.1), rgba(56, 189, 248, 0.04)),
+    var(--surface-alt);
+  padding: 1rem 1.15rem;
+  margin: 1.1rem 0 1.25rem;
+}
+.inevitability-banner > :last-child { margin-bottom: 0; }
+.inevitability-banner p { max-width: var(--measure); }
+
+.covenant-card {
+  border-color: rgba(56, 189, 248, 0.45);
+  border-left: 6px solid var(--accent);
+  background:
+    linear-gradient(160deg, rgba(56, 189, 248, 0.07), rgba(74, 222, 128, 0.04)),
+    var(--surface);
+}
+.covenant-card .badge {
+  background: rgba(56, 189, 248, 0.12);
+  color: var(--accent);
+  border-color: rgba(56, 189, 248, 0.4);
+}
+
+/* Alpha-vs-Prime / comparison matrices: wrap in .table-wrap for small screens */
+.matrix-table { font-size: 0.95rem; }
+.matrix-table th:first-child { width: 28%; }
+.matrix-table td:first-child { color: var(--heading); font-weight: 600; }
+.matrix-table .is-verified { color: var(--green); font-weight: 600; }
+.matrix-table .is-proposed { color: var(--amber); font-weight: 600; }
+
+@media (max-width: 640px) {
+  .hero-sore-thumb, .covenant-card { border-left-width: 4px; }
+  .inevitability-banner { border-left-width: 4px; padding: 0.9rem 1rem; }
+  .matrix-table th:first-child { width: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-sore-thumb, .inevitability-banner, .covenant-card { transition: none; }
+}
+
+@media (forced-colors: active) {
+  .hero-sore-thumb, .inevitability-banner, .covenant-card { border: 1px solid CanvasText; }
+}
+
+@media print {
+  .hero-sore-thumb, .inevitability-banner, .covenant-card {
+    background: #fff; border-color: #ccc; box-shadow: none;
+  }
+}

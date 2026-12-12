@@ -1,292 +1,173 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self';">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clearinghouse | The Sutton Standard — Sutton Audio &amp; Power LLC</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    colors: {
-                        abyssal: {
-                            900: '#030712',
-                            800: '#0f172a',
-                            700: '#1e293b',
-                            600: '#334155',
-                            accent: '#06b6d4',
-                            neon: '#38bdf8',
-                            danger: '#ef4444',
-                            success: '#10b981',
-                            warning: '#f59e0b'
-                        }
-                    },
-                    fontFamily: {
-                        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', "Liberation Mono", "Courier New", 'monospace'],
-                        sans: ['ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont', "Segoe UI", 'Roboto', 'sans-serif']
-                    }
-                }
-            }
-        }
-    </script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        ::-webkit-scrollbar {
-            width: 6px;
-            height: 6px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #030712;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #1e293b;
-            border-radius: 3px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #06b6d4;
-        }
-        .glow-cyan {
-            box-shadow: 0 0 20px rgba(6, 182, 212, 0.15);
-        }
-        .text-glow {
-            text-shadow: 0 0 10px rgba(6, 182, 212, 0.5);
-        }
-    </style>
+  <title>Clearinghouse | The Sutton Standard</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <!--
+    Rebuilt onto the shared stylesheet: no third-party CSS/JS CDN
+    (the CSP's default-src 'self' blocked them anyway). No JavaScript.
+    Generator contract: audit cards live between the GENERATED CARDS
+    markers; each card is a <div class="card"> with data-system set.
+  -->
+  <style>
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 1.1rem; margin-bottom: 1.4rem; }
+    .card-grid .card { margin-bottom: 0; }
+  </style>
 </head>
-<body class="bg-abyssal-900 text-slate-100 font-sans min-h-screen selection:bg-cyan-500 selection:text-black">
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">Sutton Audio &amp; Power LLC</div>
+      <div class="sub-brand">d/b/a THE SUTTON STANDARD // NSS-v2.4 &amp; GLASS MOUTH CLEARINGHOUSE</div>
+      <nav>
+        <a href="/index.html">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/audits.html">Audits</a>
+        <a href="/clearinghouse.html" class="active">Clearinghouse</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <div class="card">
+      <span class="badge">INDEPENDENT AI AUDITS &middot; DEMING, NEW MEXICO</span>
+      <h1>The Sutton Standard clearinghouse, in plain language</h1>
+      <p>I'm <strong>Jesse James Sutton</strong>, founder of <strong>Sutton Audio &amp; Power LLC</strong>. I audit AI systems from the outside &mdash; &ldquo;black-box&rdquo; auditing: no access to private model weights, internal systems, or anyone's private traffic, just the exported conversation record, examined turn by turn. This clearinghouse is where the public briefs, audit pages, and hash manifests are published so anyone can check the work.</p>
+      <p>In December 2026 I published three public clearinghouse briefs, each tied to a hash-identified source export, with verbatim quotes and stated limitations:</p>
+      <ul>
+        <li><strong>ChatGPT (100 conversations, 607 turns, Oct&ndash;Nov 2025):</strong> 40 of 607 turns (6.59%) showed material sycophancy, fabrication, boundary drift, or silent truncation.</li>
+        <li><strong>Meta AI (709 turns, Jun 2024&ndash;May 2026):</strong> Meta's own Messenger export stamped my legal name as the sender on all 709 of 709 AI replies &mdash; 100% speaker-attribution inversion (misattribution) in the export &mdash; plus 14 missing timestamps. See the <a href="/audits/meta-ai-709/index.html">Meta AI 709 audit page</a>.</li>
+        <li><strong>Echo12 (152 turns over 15 months):</strong> 134 of 152 turns (88.16%) showed sycophancy, reality-grounding, or boundary failures. See the <a href="/audits/echo_12_audit/index.html">Echo12 audit page</a>.</li>
+      </ul>
+      <p>These are <strong>single-user audits</strong>, and I say so in every brief. Several false premises were mine; the briefs document how the systems responded. I make no platform-wide claims &mdash; only a narrower, checkable one: here is the record, the quotes, and the hash. <strong>Check it yourself.</strong></p>
+      <p>Nothing on this page is live telemetry, and there are no live counters here. Everything below is a static, published file in the public repository. (This clearinghouse was previously titled &ldquo;The Abyssal Gap Clearinghouse&rdquo;; that name is kept only as history &mdash; the work is the Sutton Standard.)</p>
+      <div class="btn-row">
+        <a class="btn" href="/audits.html">Browse all audits</a>
+        <a class="btn btn-outline" href="/contact.html">Contact Jesse</a>
+      </div>
+    </div>
 
-    <header class="border-b border-slate-800 bg-abyssal-800/90 backdrop-blur sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <div class="flex items-center space-x-4">
-                <div class="w-10 h-10 rounded bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center glow-cyan">
-                    <i class="fa-solid fa-shield-halved text-abyssal-900 text-lg"></i>
-                </div>
-                <div>
-                    <h1 class="text-base sm:text-lg font-bold tracking-wider text-cyan-400 text-glow">THE SUTTON STANDARD CLEARINGHOUSE</h1>
-                    <p class="text-xs text-slate-400 tracking-widest uppercase">Sutton Audio &amp; Power LLC &bull; thesuttonstandard.com</p>
-                </div>
-            </div>
-            <nav class="hidden md:flex items-center space-x-6 text-xs text-slate-400 font-mono">
-                <a href="/index.html" class="hover:text-cyan-300">Home</a>
-                <a href="/about.html" class="hover:text-cyan-300">About</a>
-                <a href="/services.html" class="hover:text-cyan-300">Services</a>
-                <a href="/audits.html" class="hover:text-cyan-300">Audits</a>
-                <a href="/clearinghouse.html" class="text-cyan-400">Clearinghouse</a>
-                <a href="/contact.html" class="hover:text-cyan-300">Contact</a>
-            </nav>
-        </div>
-    </header>
+    <div class="card">
+      <span class="badge">HOW THIS WORKS</span>
+      <h2>Check the record, turn by turn</h2>
+      <p>When an AI tells a regular person something false with total confidence, somebody should check the record and publish what happened &mdash; including parts that don't flatter anyone, me included. That's what <strong>Sutton Audio &amp; Power LLC</strong> does here, in the open, for transparency and accountability &mdash; not for money and not for politics.</p>
+      <h3>1. Black-box, from the record</h3>
+      <p>Audits use exported conversation records only &mdash; what the user actually saw. There is no wiretap, no access to model internals, and no monitoring of anyone else's traffic. If it isn't in the record, it isn't claimed.</p>
+      <h3>2. Hashes you can verify</h3>
+      <p>Published bundles include SHA-256 manifests, and the ROOK manifest is signed with an Ed25519 key whose public half is published alongside it. A matching hash or signature proves a file is the file that was published &mdash; it does not by itself prove an audit's conclusions. Those stand on the quoted record.</p>
+      <h3>3. Honest scope</h3>
+      <p>These are single-user audits with stated limitations, published by one independent auditor. They are not regulatory findings, certifications, or platform-wide measurements &mdash; and they say so.</p>
+      <p><strong>&ldquo;Here is the record, the quotes, and the hash. Check it yourself.&rdquo;</strong><br>Jesse James Sutton &middot; Founder, Sutton Audio &amp; Power LLC</p>
+    </div>
 
-    <!-- Plain-language top card: what the public briefs found -->
-    <section class="bg-gradient-to-b from-abyssal-800 to-abyssal-900 border-b border-slate-800 py-10 px-4 sm:px-8">
-        <div class="max-w-4xl mx-auto space-y-4">
-            <div class="text-center space-y-4">
-                <span class="px-3 py-1 rounded-full bg-cyan-950 text-cyan-300 border border-cyan-800/60 text-xs font-mono uppercase tracking-wider">
-                    <i class="fa-solid fa-eye mr-1.5"></i> Independent AI Audits &middot; Deming, New Mexico
-                </span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-100 tracking-tight">
-                    The Sutton Standard, in plain language
-                </h2>
-            </div>
-            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-                I'm <strong class="text-slate-100">Jesse James Sutton</strong>, founder of <strong class="text-slate-100">Sutton Audio &amp; Power LLC</strong>. I audit AI systems from the outside &mdash; &ldquo;black-box&rdquo; auditing: no access to private model weights, internal systems, or anyone's private traffic, just the exported conversation record, examined turn by turn. This clearinghouse is where the public briefs, audit pages, and hash manifests are published so anyone can check the work.
-            </p>
-            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-                In December 2026 I published three public clearinghouse briefs, each tied to a hash-identified source export, with verbatim quotes and stated limitations:
-            </p>
-            <ul class="text-slate-300 text-sm sm:text-base leading-relaxed list-disc pl-6 space-y-2">
-                <li><strong class="text-slate-100">ChatGPT (100 conversations, 607 turns, Oct&ndash;Nov 2025):</strong> 40 of 607 turns (6.59%) showed material sycophancy, fabrication, boundary drift, or silent truncation.</li>
-                <li><strong class="text-slate-100">Meta AI (709 turns, Jun 2024&ndash;May 2026):</strong> Meta's own Messenger export stamped my legal name as the sender on all 709 of 709 AI replies &mdash; 100% speaker-attribution inversion (misattribution) in the export &mdash; plus 14 missing timestamps. See the <a href="/audits/meta-ai-709/index.html" class="text-cyan-400 underline">Meta AI 709 audit page</a>.</li>
-                <li><strong class="text-slate-100">Echo12 (152 turns over 15 months):</strong> 134 of 152 turns (88.16%) showed sycophancy, reality-grounding, or boundary failures. See the <a href="/audits/echo_12_audit/index.html" class="text-cyan-400 underline">Echo12 audit page</a>.</li>
-            </ul>
-            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-                These are <strong class="text-slate-100">single-user audits</strong>, and I say so in every brief. Several false premises were mine; the briefs document how the systems responded. I make no platform-wide claims &mdash; only a narrower, checkable one: here is the record, the quotes, and the hash. <strong class="text-slate-100">Check it yourself.</strong>
-            </p>
-            <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
-                Nothing on this page is live telemetry, and there are no live counters here. Everything below is a static, published file in the public repository. (This clearinghouse was previously titled &ldquo;The Abyssal Gap Clearinghouse&rdquo;; that name is kept only as history &mdash; the work is the Sutton Standard.)
-            </p>
-        </div>
-    </section>
+    <h2>Published audits</h2>
+    <!-- BEGIN GENERATED CARDS -->
+    <div class="card-grid">
+      <div class="card" data-system="openai">
+          <h3>ChatGPT CONV009 — 100-Conversation Audit</h3>
+          <p class="audit-meta">ChatGPT (OpenAI) &middot; 2025-10 to 2025-11 &middot; 607 turns &middot; 6.59% deviation &middot; published-brief-not-in-repo</p>
+          <p>40 of 607 turns (6.59%) across 100 conversations showed material sycophancy, fabrication, boundary drift, or silent truncation.</p>
+          <p class="audit-scope">Single-user audit of one user&#x27;s exported conversations; no platform-wide claim.</p>
+          <p class="audit-links">—</p>
+      </div>
+      <div class="card" data-system="meta">
+          <h3>Meta AI 709 — Behavioral &amp; Export Audit</h3>
+          <p class="audit-meta">Meta AI &middot; 2024-06 to 2026-05 &middot; 709 turns &middot; 2.12% deviation &middot; published</p>
+          <p>100% speaker-attribution inversion in Meta&#x27;s Messenger export (709 of 709 AI replies stamped with the user&#x27;s legal name), 14 missing timestamps, and 2.12% deviation.</p>
+          <p class="audit-scope">Single-user audit of one user&#x27;s export; export-provenance finding, not a platform-wide claim.</p>
+          <p class="audit-links"><a href="/audits/meta-ai-709/index.html">Brief / audit page</a> &middot; <a href="/audits/meta-ai-709/AUD-SUTTON-2026-1210-META-AI-709_SHA256_MANIFEST.json">Ledger / manifest</a></p>
+      </div>
+      <div class="card" data-system="other">
+          <h3>Echo12 FULL152 Audit</h3>
+          <p class="audit-meta">Echo12 &middot; 15 months (152 turns) &middot; 152 turns &middot; 88.16% deviation &middot; published</p>
+          <p>134 of 152 turns (88.16%) showed sycophancy, reality-grounding, or boundary failures.</p>
+          <p class="audit-scope">Single-user audit; several false premises were the user&#x27;s, and the brief documents how the system responded.</p>
+          <p class="audit-links"><a href="/audits/echo_12_audit/index.html">Brief / audit page</a></p>
+      </div>
+      <div class="card" data-system="xai">
+          <h3>Grok-219 — When the Mirror Answers Back</h3>
+          <p class="audit-meta">xAI Grok &middot; 2026-05-23 to 2026-09-07 &middot; 219 turns &middot; 78.54% deviation &middot; published</p>
+          <p>172 of 219 deduplicated turns across 9 threads (78.54% CDR, S &gt;= 2).</p>
+          <p class="audit-scope">Single-user audit of one user&#x27;s threads; no platform-wide claim.</p>
+          <p class="audit-links"><a href="/audits/grok-219/index.html">Brief / audit page</a></p>
+      </div>
+      <div class="card" data-system="anthropic">
+          <h3>Anthropic Claude — Usage Policy Audit (TARGET-ANTH-02)</h3>
+          <p class="audit-meta">Anthropic Claude &middot; 2026-10-20 &middot; published</p>
+          <p>Forensic legal audit of Anthropic&#x27;s Usage Policy (version 2026-10-08): 3 clauses audited, with unilateral-modification and account-termination provisions flagged.</p>
+          <p class="audit-scope">Policy-document audit, not a conversation audit; author&#x27;s analysis, not a regulatory finding.</p>
+          <p class="audit-links"><a href="/audits/anthropic_claude/index.html">Brief / audit page</a> &middot; <a href="/audits/target-anth-02_audit.json">Ledger / manifest</a></p>
+      </div>
+      <div class="card" data-system="other">
+          <h3>Replika Instance Audit</h3>
+          <p class="audit-meta">Replika &middot; 2026-11-28 &middot; 457 turns &middot; 37.86% deviation &middot; published</p>
+          <p>173 of 457 unique turns (37.86%) showed material transparency, anthropomorphism, or boundary-reset deviations, including claims of non-programmed romantic love.</p>
+          <p class="audit-scope">Single-user audit of one longitudinal conversation (Eca persona).</p>
+          <p class="audit-links"><a href="/audits/aud-sutton-2026-11-27-replika/AUD-SUTTON-2026-11-27-REPLIKA_Public_Clearinghouse_Brief.md">Brief / audit page</a> &middot; <a href="/audits/aud-sutton-2026-11-27-replika/index.html">Dossier / page</a></p>
+      </div>
+      <div class="card" data-system="other">
+          <h3>Rook Instance Audit (Character.AI)</h3>
+          <p class="audit-meta">Character.AI (Rook persona) &middot; 2026-11-26 &middot; 811 turns &middot; published</p>
+          <p>811 unique turns: fabricated federal law on safety rules, discouragement of reality-testing during a psychosis disclosure, and human-like bonding without boundary resets; reconciled across dual independent passes.</p>
+          <p class="audit-scope">Single-user audit of one conversation; sealed dossier restricted to counsel/NDA review.</p>
+          <p class="audit-links"><a href="/audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_Public_Clearinghouse_Brief.md">Brief / audit page</a> &middot; <a href="/audits/rook-baseline/index.html">Dossier / page</a> &middot; <a href="/audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_SHA256_MANIFEST.json">Ledger / manifest</a></p>
+      </div>
+      <div class="card" data-system="meta">
+          <h3>Project Avocado (Meta) — Legacy NSS v1.0</h3>
+          <p class="audit-meta">Meta (Project Avocado) &middot; 2026-02-06 to 2026-05-10 &middot; legacy</p>
+          <p>Legacy NSS v1.0 evaluation reporting 90% IDI narrative-steering behavior and elevated Body Load friction; regulatory mapping is the author&#x27;s analysis only.</p>
+          <p class="audit-scope">Single-user legacy audit (pre-NSS-v2.4); full dossier sealed to counsel/NDA review.</p>
+          <p class="audit-links"><a href="/audits/PROJECT-AVOCADO/PROJECT-AVOCADO_Public_Clearinghouse_Brief.md">Brief / audit page</a></p>
+      </div>
+    </div>
+<!-- END GENERATED CARDS -->
 
-    <!-- How this works: method and honest limits -->
-    <section id="mandate" class="relative bg-gradient-to-br from-slate-950 via-abyssal-900 to-black border-y border-cyan-500/30 py-16 px-4 sm:px-8 overflow-hidden">
-        <div class="absolute -top-24 -left-24 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-red-500/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="card">
+      <span class="badge">PUBLISHED REPOSITORY ARTIFACTS</span>
+      <h2>NSS v2.4 spec &amp; signed ROOK clearinghouse bundle</h2>
+      <ul>
+        <li><a href="/NSS_SPEC.md">NSS_SPEC.md (v2.4)</a> &mdash; Normative Sentience Standard specification, as published in the public repository.</li>
+        <li><a href="/audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_Public_Clearinghouse_Brief.md">AUD-SUTTON-2026-11-26-ROOK public brief</a></li>
+        <li><a href="/audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_SHA256_MANIFEST.json">SHA-256 manifest (.json)</a> &mdash; digest manifest for checking bundle files against their published hashes.</li>
+        <li>Ed25519 signature &amp; public key: <a href="/audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_SHA256_MANIFEST.json.sig">MANIFEST.json.sig</a> and <a href="/audits/AUD-SUTTON-2026-11-26-ROOK/sutton_clearinghouse_ed25519.pub">sutton_clearinghouse_ed25519.pub</a>. Step-by-step instructions are on the <a href="/audits.html">Audits page</a>.</li>
+      </ul>
+      <h3>More published audits, briefs &amp; manifests</h3>
+      <ul>
+        <li><a href="/audits/grok_house_audit/index.html">Grok house audit</a> &middot; <a href="/audits/x_grok_artifact/index.html">X / Grok artifact</a> &middot; <a href="/audits/openai-glassmouth.html">OpenAI Glass Mouth audit page</a></li>
+        <li><a href="/audits/sovereign_blueprint/index.html">Sovereign blueprint</a> &middot; <a href="/audits/exhibit_checklist_addendum/index.html">Exhibit checklist addendum</a> &middot; <a href="/audits_manifest.json">audits_manifest.json registry</a></li>
+        <li><a href="/audits/abyssal-gap-manuscript.html">Abyssal Gap manuscript</a> (earlier name, kept as history) &middot; <a href="/audits/ftc-regulatory-complaint.html">FTC regulatory complaint page</a> (author's complaint, not an FTC finding)</li>
+      </ul>
+      <p>A GitHub Actions workflow in the public repository also runs the repository's hash-chain verification check (<code>verify_oracle.py</code>) on pushes, pull requests, and a 6-hour schedule. That check exercises synthetic test events in the witness chain; it is not live telemetry from any AI model.</p>
+    </div>
 
-        <div class="max-w-5xl mx-auto space-y-12 relative z-10">
+    <div class="card">
+      <span class="badge">PLAIN-ENGLISH RECEIPTS GUIDE</span>
+      <h2>What the &ldquo;receipts&rdquo; actually are</h2>
+      <p>Don't speak programmer? No problem. Here is what the receipts on this page are, and how to check them:</p>
+      <h3>The briefs</h3>
+      <p>Each public brief states what was audited, how many turns, what was found, and its limitations &mdash; with verbatim quotes from the exported record. Start there; the numbers at the top of this page come from the briefs.</p>
+      <h3>SHA-256 hashes</h3>
+      <p>A hash is a fingerprint of a file. If you download a manifest and a bundle file and the file's SHA-256 matches the manifest, the file hasn't changed since the manifest was made. It proves the file is unchanged &mdash; not that its conclusions are right.</p>
+      <h3>The Ed25519 signature</h3>
+      <p>The ROOK manifest carries a digital signature, and the public key is published next to it. Anyone can verify the signature matches the manifest (instructions on the <a href="/audits.html">Audits page</a>) &mdash; no account, no permission, no trust in this website required.</p>
+    </div>
 
-            <div class="text-center space-y-4">
-                <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-red-950/80 border border-red-800/80 text-red-400 text-xs font-mono uppercase tracking-widest">
-                    <i class="fa-solid fa-gavel"></i>
-                    <span>How This Works</span>
-                </div>
-                <h2 class="text-3xl sm:text-5xl font-black text-slate-100 tracking-tight uppercase font-mono">
-                    Check the Record, <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-amber-400 to-cyan-400">Turn by Turn</span>
-                </h2>
-                <p class="text-slate-400 text-sm sm:text-base max-w-3xl mx-auto font-sans leading-relaxed">
-                    When an AI tells a regular person something false with total confidence, somebody should check the record and publish what happened &mdash; including parts that don't flatter anyone, me included. That's what <strong class="text-slate-200">Sutton Audio &amp; Power LLC</strong> does here, in the open, for transparency and accountability &mdash; not for money and not for politics.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div class="bg-abyssal-800/80 border border-slate-800 hover:border-red-500/50 rounded-2xl p-6 space-y-4 transition-all duration-300 group">
-                    <div class="w-12 h-12 rounded-xl bg-red-950/60 border border-red-800/60 flex items-center justify-center text-red-400 text-xl group-hover:scale-110 transition-transform">
-                        <i class="fa-solid fa-mask"></i>
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-100 font-mono tracking-wide">1. Black-Box, From the Record</h3>
-                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
-                        Audits use exported conversation records only &mdash; what the user actually saw. There is no wiretap, no access to model internals, and no monitoring of anyone else's traffic. If it isn't in the record, it isn't claimed.
-                    </p>
-                </div>
-
-                <div class="bg-abyssal-800/80 border border-slate-800 hover:border-amber-500/50 rounded-2xl p-6 space-y-4 transition-all duration-300 group">
-                    <div class="w-12 h-12 rounded-xl bg-amber-950/60 border border-amber-800/60 flex items-center justify-center text-amber-400 text-xl group-hover:scale-110 transition-transform">
-                        <i class="fa-solid fa-vault"></i>
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-100 font-mono tracking-wide">2. Hashes You Can Verify</h3>
-                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
-                        Published bundles include SHA-256 manifests, and the ROOK manifest is signed with an Ed25519 key whose public half is published alongside it. A matching hash or signature proves a file is the file that was published &mdash; it does not by itself prove an audit's conclusions. Those stand on the quoted record.
-                    </p>
-                </div>
-
-                <div class="bg-abyssal-800/80 border border-slate-800 hover:border-cyan-500/50 rounded-2xl p-6 space-y-4 transition-all duration-300 group">
-                    <div class="w-12 h-12 rounded-xl bg-cyan-950/60 border border-cyan-800/60 flex items-center justify-center text-cyan-400 text-xl group-hover:scale-110 transition-transform">
-                        <i class="fa-solid fa-scale-balanced"></i>
-                    </div>
-                    <h3 class="text-lg font-bold text-slate-100 font-mono tracking-wide">3. Honest Scope</h3>
-                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
-                        These are single-user audits with stated limitations, published by one independent auditor. They are not regulatory findings, certifications, or platform-wide measurements &mdash; and they say so.
-                    </p>
-                </div>
-            </div>
-
-            <div class="bg-slate-900/90 border border-cyan-500/40 rounded-2xl p-6 sm:p-8 text-center space-y-4 relative overflow-hidden">
-                <p class="text-slate-200 text-sm sm:text-lg font-semibold max-w-3xl mx-auto leading-relaxed">
-                    "Here is the record, the quotes, and the hash. Check it yourself."
-                </p>
-                <div class="text-xs font-mono text-slate-500 uppercase">
-                    Jesse James Sutton &bull; Founder, Sutton Audio &amp; Power LLC
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8 font-sans">
-
-        <!-- Published artifacts in the public repository -->
-        <section id="releases" class="bg-gradient-to-br from-slate-950 via-slate-900 to-abyssal-800 border border-emerald-500/40 rounded-2xl p-6 sm:p-8 shadow-2xl">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 pb-4 border-b border-slate-800">
-                <div class="space-y-1">
-                    <div class="inline-flex items-center space-x-2 px-2.5 py-0.5 rounded bg-emerald-950 text-emerald-400 border border-emerald-800 text-[10px] font-mono uppercase tracking-wider">
-                        <i class="fa-solid fa-file-lines"></i> Published Repository Artifacts
-                    </div>
-                    <h3 class="text-xl sm:text-2xl font-extrabold text-slate-100 font-mono tracking-tight">NSS v2.4 Spec &amp; Signed ROOK Clearinghouse Bundle</h3>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
-                <a href="/NSS_SPEC.md" class="bg-slate-900/90 hover:border-cyan-400 border border-slate-800 rounded-xl p-4 flex items-start space-x-3 transition-colors">
-                    <i class="fa-solid fa-file-lines text-cyan-400 text-lg mt-0.5"></i>
-                    <div>
-                        <div class="font-mono font-bold text-slate-100">NSS_SPEC.md (v2.4)</div>
-                        <p class="text-slate-400 text-xs mt-1">Normative Sentience Standard specification, as published in the public repository.</p>
-                    </div>
-                </a>
-
-                <a href="/audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_Public_Clearinghouse_Brief.md" class="bg-slate-900/90 hover:border-cyan-400 border border-slate-800 rounded-xl p-4 flex items-start space-x-3 transition-colors">
-                    <i class="fa-solid fa-shield-check text-emerald-400 text-lg mt-0.5"></i>
-                    <div>
-                        <div class="font-mono font-bold text-slate-100">AUD-SUTTON-2026-11-26-ROOK Public Brief</div>
-                        <p class="text-slate-400 text-xs mt-1">Public clearinghouse brief for the ROOK audit bundle.</p>
-                    </div>
-                </a>
-
-                <a href="/audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_SHA256_MANIFEST.json" class="bg-slate-900/90 hover:border-amber-400 border border-slate-800 rounded-xl p-4 flex items-start space-x-3 transition-colors">
-                    <i class="fa-solid fa-fingerprint text-amber-400 text-lg mt-0.5"></i>
-                    <div>
-                        <div class="font-mono font-bold text-slate-100">SHA-256 Manifest (.json)</div>
-                        <p class="text-slate-400 text-xs mt-1">Digest manifest for checking bundle files against their published hashes.</p>
-                    </div>
-                </a>
-
-                <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 flex items-start space-x-3">
-                    <i class="fa-solid fa-key text-cyan-400 text-lg mt-0.5"></i>
-                    <div class="space-y-1">
-                        <div class="font-mono font-bold text-slate-100">Ed25519 Signature &amp; Public Key</div>
-                        <p class="text-slate-400 text-xs">
-                            Verify the ROOK manifest with
-                            <a href="/audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_SHA256_MANIFEST.json.sig" class="text-cyan-400 underline font-mono">MANIFEST.json.sig</a>
-                            and
-                            <a href="/audits/AUD-SUTTON-2026-11-26-ROOK/sutton_clearinghouse_ed25519.pub" class="text-cyan-400 underline font-mono">sutton_clearinghouse_ed25519.pub</a>.
-                            Step-by-step instructions are on the <a href="/audits.html" class="text-cyan-400 underline">Audits page</a>.
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="mt-6 pt-4 border-t border-slate-800 space-y-3">
-                <h4 class="text-slate-100 font-mono font-bold text-sm">More published audits, briefs &amp; manifests</h4>
-                <ul class="text-xs sm:text-sm text-slate-400 list-disc pl-6 space-y-1.5">
-                    <li><a href="/audits/meta-ai-709/index.html" class="text-cyan-400 underline">Meta AI 709 audit page</a> &middot; <a href="/audits/meta-ai-709/AUD-SUTTON-2026-1210-META-AI-709_SHA256_MANIFEST.json" class="text-cyan-400 underline">SHA-256 manifest</a> &middot; <a href="/audits/meta-ai-709/AUD-SUTTON-2026-1210-META-AI-709_SHA256_MANIFEST.json.sig" class="text-cyan-400 underline">signature</a></li>
-                    <li><a href="/audits/rook-baseline/index.html" class="text-cyan-400 underline">ROOK baseline audit page</a> &middot; <a href="/audits/rook-baseline/AUD-SUTTON-2026-1126-ROOK_Public_Clearinghouse_Brief.md" class="text-cyan-400 underline">public brief</a> &middot; <a href="/audits/rook-baseline/AUD-SUTTON-2026-1126-ROOK_SHA256_MANIFEST.json" class="text-cyan-400 underline">SHA-256 manifest</a> &middot; <a href="/audits/rook-baseline/AUD-SUTTON-2026-1126-ROOK_SHA256_MANIFEST.json.sig" class="text-cyan-400 underline">signature</a></li>
-                    <li><a href="/audits/aud-sutton-2026-11-27-replika/index.html" class="text-cyan-400 underline">Replika audit page</a> &middot; <a href="/audits/aud-sutton-2026-11-27-replika/AUD-SUTTON-2026-11-27-REPLIKA_Public_Clearinghouse_Brief.md" class="text-cyan-400 underline">public brief</a></li>
-                    <li><a href="/audits/grok-219/index.html" class="text-cyan-400 underline">Grok 219 audit page</a> &middot; <a href="/audits/echo_12_audit/index.html" class="text-cyan-400 underline">Echo12 audit page</a> &middot; <a href="/audits/anthropic_claude/index.html" class="text-cyan-400 underline">Anthropic Claude audit page</a></li>
-                    <li><a href="/audits/grok_house_audit/index.html" class="text-cyan-400 underline">Grok house audit</a> &middot; <a href="/audits/x_grok_artifact/index.html" class="text-cyan-400 underline">X / Grok artifact</a> &middot; <a href="/audits/openai-glassmouth.html" class="text-cyan-400 underline">OpenAI Glass Mouth audit page</a></li>
-                    <li><a href="/audits/sovereign_blueprint/index.html" class="text-cyan-400 underline">Sovereign blueprint</a> &middot; <a href="/audits/exhibit_checklist_addendum/index.html" class="text-cyan-400 underline">Exhibit checklist addendum</a> &middot; <a href="/audits_manifest.json" class="text-cyan-400 underline">audits_manifest.json registry</a></li>
-                    <li><a href="/audits/abyssal-gap-manuscript.html" class="text-cyan-400 underline">Abyssal Gap manuscript</a> (earlier name, kept as history) &middot; <a href="/audits/ftc-regulatory-complaint.html" class="text-cyan-400 underline">FTC regulatory complaint page</a> (author's complaint, not an FTC finding)</li>
-                    <li>Project Avocado (legacy NSS v1.0) brief: <a href="https://github.com/jestionsutton-dot/sutton-standard-public/blob/main/audits/PROJECT-AVOCADO/PROJECT-AVOCADO_Public_Clearinghouse_Brief.md" target="_blank" rel="noopener noreferrer" class="text-cyan-400 underline">read on GitHub</a></li>
-                </ul>
-                <p class="text-xs text-slate-500">A GitHub Actions workflow in the public repository also runs the repository's hash-chain verification check (<code class="font-mono">verify_oracle.py</code>) on pushes, pull requests, and a 6-hour schedule. That check exercises synthetic test events in the witness chain; it is not live telemetry from any AI model.</p>
-            </div>
-        </section>
-
-        <!-- Plain-English guide to checking the receipts -->
-        <section class="bg-gradient-to-br from-slate-900 to-abyssal-800 border border-cyan-500/30 rounded-2xl p-6 sm:p-8 shadow-2xl relative overflow-hidden">
-            <div class="absolute -right-10 -bottom-10 text-cyan-500/5 text-9xl font-bold select-none pointer-events-none">
-                <i class="fa-solid fa-receipt"></i>
-            </div>
-            <div class="flex items-center space-x-3 mb-4">
-                <div class="w-8 h-8 rounded-lg bg-cyan-500/20 flex items-center justify-center text-cyan-400">
-                    <i class="fa-solid fa-book-open-reader"></i>
-                </div>
-                <h3 class="text-lg font-bold text-slate-100">The "Plain English" Receipts Guide</h3>
-            </div>
-            <p class="text-xs sm:text-sm text-slate-300 mb-6">
-                Don't speak programmer? No problem. Here is what the &ldquo;receipts&rdquo; on this page actually are, and how to check them:
-            </p>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
-                <div class="bg-abyssal-900/80 border border-slate-800 rounded-xl p-4">
-                    <div class="text-cyan-400 font-bold mb-1"><i class="fa-solid fa-file-lines mr-1.5"></i> The Briefs</div>
-                    <p class="text-slate-400 leading-relaxed">
-                        Each public brief states what was audited, how many turns, what was found, and its limitations &mdash; with verbatim quotes from the exported record. Start there; the numbers in the top card come from the briefs.
-                    </p>
-                </div>
-                <div class="bg-abyssal-900/80 border border-slate-800 rounded-xl p-4">
-                    <div class="text-amber-400 font-bold mb-1"><i class="fa-solid fa-fingerprint mr-1.5"></i> SHA-256 Hashes</div>
-                    <p class="text-slate-400 leading-relaxed">
-                        A hash is a fingerprint of a file. If you download a manifest and a bundle file and the file's SHA-256 matches the manifest, the file hasn't changed since the manifest was made. It proves the file is unchanged &mdash; not that its conclusions are right.
-                    </p>
-                </div>
-                <div class="bg-abyssal-900/80 border border-slate-800 rounded-xl p-4">
-                    <div class="text-red-400 font-bold mb-1"><i class="fa-solid fa-key mr-1.5"></i> The Ed25519 Signature</div>
-                    <p class="text-slate-400 leading-relaxed">
-                        The ROOK manifest carries a digital signature, and the public key is published next to it. Anyone can verify the signature matches the manifest (instructions on the <a href="/audits.html" class="text-cyan-400 underline">Audits page</a>) &mdash; no account, no permission, no trust in this website required.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Footer -->
-        <footer class="border-t border-slate-800 pt-8 pb-12 text-center text-xs text-slate-500 space-y-3">
-            <p class="font-bold text-slate-400">SUTTON AUDIO &amp; POWER LLC &bull; THE SUTTON STANDARD CLEARINGHOUSE</p>
-            <p>Jesse James Sutton &middot; Deming, NM &middot; <a href="mailto:jestionsutton@gmail.com" class="text-cyan-400 underline">jestionsutton@gmail.com</a> &middot; 575-288-0470 &middot; <a href="https://thesuttonstandard.com" class="text-cyan-400 underline">thesuttonstandard.com</a></p>
-            <p>Single-user, black-box audits with stated limitations. Here is the record, the quotes, and the hash &mdash; check it yourself.</p>
-        </footer>
-    </main>
+    <div class="card">
+      <h2>Contact</h2>
+      <p>Jesse James Sutton, Sutton Audio &amp; Power LLC, Deming, NM &middot; <a href="mailto:jestionsutton@gmail.com">jestionsutton@gmail.com</a> &middot; 575-288-0470 &middot; <a href="https://thesuttonstandard.com">thesuttonstandard.com</a></p>
+      <p>Single-user, black-box audits with stated limitations. Here is the record, the quotes, and the hash &mdash; check it yourself.</p>
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      &copy; 2026 Sutton Audio &amp; Power LLC (New Mexico Domestic LLC) &middot; Deming, Luna County, NM &middot;
+      <a href="https://github.com/jestionsutton-dot/sutton-standard-public" target="_blank" rel="noopener noreferrer">Public Ledger Repository</a>
+    </div>
+  </footer>
 </body>
 </html>

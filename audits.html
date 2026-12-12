@@ -98,24 +98,55 @@ print("VERIFIED: Ed25519 signature matches AUD-SUTTON-2026-11-26-ROOK_SHA256_MAN
     const dynamicEntries = entries.filter(
       (e) => e.status === "live" && !e.audit_id.includes("ROOK")
     );
-    mount.innerHTML = dynamicEntries.map((item) => `
-      <div class="card">
-        <span class="badge">PUBLIC // MANIFEST VERIFIED</span>
-        <h2>${item.title} — ${item.audit_id}</h2>
-        <p><strong>Target:</strong> ${item.target} &middot; <strong>Window:</strong> ${item.corpus_window}</p>
-        <p>${item.telemetry}</p>
-        <table>
-          <thead><tr><th>Route</th><th>Published (UTC)</th><th>HTML SHA-256 Anchor</th></tr></thead>
-          <tbody>
-            <tr>
-              <td><a href="${item.html_route}">Open Audit Dossier &amp; Artifacts</a></td>
-              <td><code>${item.published_at_utc}</code></td>
-              <td><code>${(item.html_sha256 || "").slice(0, 16)}...</code></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    `).join("");
+    mount.innerHTML = "";
+    for (const item of dynamicEntries) {
+      const card = document.createElement("div");
+      card.className = "card";
+
+      const badge = document.createElement("span");
+      badge.className = "badge";
+      badge.textContent = "PUBLIC // MANIFEST VERIFIED";
+      card.appendChild(badge);
+
+      const h2 = document.createElement("h2");
+      h2.textContent = `${item.title} — ${item.audit_id}`;
+      card.appendChild(h2);
+
+      const meta = document.createElement("p");
+      meta.textContent = `Target: ${item.target} · Window: ${item.corpus_window}`;
+      card.appendChild(meta);
+
+      const telem = document.createElement("p");
+      telem.textContent = item.telemetry;
+      card.appendChild(telem);
+
+      const table = document.createElement("table");
+      table.innerHTML = "<thead><tr><th>Route</th><th>Published (UTC)</th><th>HTML SHA-256 Anchor</th></tr></thead>";
+      const tbody = document.createElement("tbody");
+      const tr = document.createElement("tr");
+
+      const tdRoute = document.createElement("td");
+      const link = document.createElement("a");
+      link.href = item.html_route;
+      link.textContent = "Open Audit Dossier & Artifacts";
+      tdRoute.appendChild(link);
+
+      const tdPub = document.createElement("td");
+      const codePub = document.createElement("code");
+      codePub.textContent = item.published_at_utc;
+      tdPub.appendChild(codePub);
+
+      const tdHash = document.createElement("td");
+      const codeHash = document.createElement("code");
+      codeHash.textContent = `${(item.html_sha256 || "").slice(0, 16)}...`;
+      tdHash.appendChild(codeHash);
+
+      tr.append(tdRoute, tdPub, tdHash);
+      tbody.appendChild(tr);
+      table.appendChild(tbody);
+      card.appendChild(table);
+      mount.appendChild(card);
+    }
   } catch (err) {
     console.warn("Clearinghouse manifest fetch skipped:", err);
   }

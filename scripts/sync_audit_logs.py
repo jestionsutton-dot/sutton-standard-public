@@ -218,7 +218,48 @@ def main() -> None:
         entry["html_sha256"] = sha256_bytes(target_html.read_bytes())
 
     ordered = sorted(by_id.values(), key=lambda x: x.get("published_at_utc", ""), reverse=True)
+def update_audits_html(ordered: list[dict]) -> None:
+    audits_html = REPO_ROOT / "audits.html"
+    if not audits_html.exists():
+        return
+    page = audits_html.read_text(encoding="utf-8")
+    # Strip any legacy inline JS loader so strict CSP (default-src 'self') stays clean
+    page = re.sub(
+        r"\s*<script>\s*\(async function loadClearinghouseManifest\(\)[\s\S]*?</script>",
+        "",
+        page,
+    )
+    cards = []
+    for item in ordered:
+        if item.get("status") != "live" or "ROOK" in item.get("audit_id", ""):
+            continue
+        digest_short = html.escape((item.get("html_sha256") or "")[:16])
+        cards.append(f"""  <div class="card">
+    <span class="badge">PUBLIC // MANIFEST VERIFIED</span>
+    <h2>{html.escape(item['title'])} &mdash; {html.escape(item['audit_id'])}</h2>
+    <p><strong>Target:</strong> {html.escape(item['target'])} &middot; <strong>Window:</strong> {html.escape(item['corpus_window'])}</p>
+    <p>{html.escape(item['telemetry'])}</p>
+    <table>
+      <thead><tr><th>Route</th><th>Published (UTC)</th><th>HTML SHA-256 Anchor</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><a href="{html.escape(item['html_route'])}">Open Audit Dossier &amp; Artifacts</a></td>
+          <td><code>{html.escape(item['published_at_utc'])}</code></td>
+          <td><code>{digest_short}...</code></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>""")
+
+    feed_block = '<div id="live-manifest-feed">\n' + "\n".join(cards) + '\n  </div>'
+    if re.search(r'<div id="live-manifest-feed">[\s\S]*?</div>', page):
+        page = re.sub(r'<div id="live-manifest-feed">[\s\S]*?</div>', lambda _: feed_block, page, count=1)
+    else:
+        page = page.replace('<main class="container">', '<main class="container">\n  ' + feed_block, 1)
+    audits_html.write_text(page, encoding="utf-8")
+
     MANIFEST_PATH.write_text(json.dumps(ordered, indent=2) + "\n", encoding="utf-8")
+    update_audits_html(ordered)
     print(f"[OK] Updated {MANIFEST_PATH} with {len(ordered)} entries.")
 
 

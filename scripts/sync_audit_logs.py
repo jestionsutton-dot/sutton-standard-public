@@ -219,48 +219,55 @@ def main() -> None:
 
     ordered = sorted(by_id.values(), key=lambda x: x.get("published_at_utc", ""), reverse=True)
 def update_audits_html(ordered: list[dict]) -> None:
+    import html as _html
     audits_html = REPO_ROOT / "audits.html"
     if not audits_html.exists():
         return
     page = audits_html.read_text(encoding="utf-8")
-    # Strip any legacy inline JS loader so strict CSP (default-src 'self') stays clean
-    page = re.sub(
-        r"\s*<script>\s*\(async function loadClearinghouseManifest\(\)[\s\S]*?</script>",
-        "",
-        page,
-    )
+    while "<script" in page and "</script>" in page:
+        s0 = page.index("<script")
+        s1 = page.index("</script>", s0) + len("</script>")
+        page = page[:s0].rstrip() + "\n" + page[s1:].lstrip()
+
     cards = []
     for item in ordered:
         if item.get("status") != "live" or "ROOK" in item.get("audit_id", ""):
             continue
-        digest_short = html.escape((item.get("html_sha256") or "")[:16])
-        cards.append(f"""  <div class="card">
-    <span class="badge">PUBLIC // MANIFEST VERIFIED</span>
-    <h2>{html.escape(item['title'])} &mdash; {html.escape(item['audit_id'])}</h2>
-    <p><strong>Target:</strong> {html.escape(item['target'])} &middot; <strong>Window:</strong> {html.escape(item['corpus_window'])}</p>
-    <p>{html.escape(item['telemetry'])}</p>
-    <table>
-      <thead><tr><th>Route</th><th>Published (UTC)</th><th>HTML SHA-256 Anchor</th></tr></thead>
-      <tbody>
-        <tr>
-          <td><a href="{html.escape(item['html_route'])}">Open Audit Dossier &amp; Artifacts</a></td>
-          <td><code>{html.escape(item['published_at_utc'])}</code></td>
-          <td><code>{digest_short}...</code></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>""")
+        digest_short = _html.escape((item.get("html_sha256") or "")[:16])
+        cards.append(
+            f'  <div class="card">\n'
+            f'    <span class="badge">PUBLIC // MANIFEST VERIFIED</span>\n'
+            f'    <h2>{_html.escape(item["title"])} &mdash; {_html.escape(item["audit_id"])}</h2>\n'
+            f'    <p><strong>Target:</strong> {_html.escape(item["target"])} &middot; <strong>Window:</strong> {_html.escape(item["corpus_window"])}</p>\n'
+            f'    <p>{_html.escape(item["telemetry"])}</p>\n'
+            f'    <table>\n'
+            f'      <thead><tr><th>Route</th><th>Published (UTC)</th><th>HTML SHA-256 Anchor</th></tr></thead>\n'
+            f'      <tbody>\n'
+            f'        <tr>\n'
+            f'          <td><a href="{_html.escape(item["html_route"])}">Open Audit Dossier &amp; Artifacts</a></td>\n'
+            f'          <td><code>{_html.escape(item["published_at_utc"])}</code></td>\n'
+            f'          <td><code>{digest_short}...</code></td>\n'
+            f'        </tr>\n'
+            f'      </tbody>\n'
+            f'    </table>\n'
+            f'  </div>'
+        )
 
-    feed_block = '<div id="live-manifest-feed">\n' + "\n".join(cards) + '\n  </div>'
-    if re.search(r'<div id="live-manifest-feed">[\s\S]*?</div>', page):
-        page = re.sub(r'<div id="live-manifest-feed">[\s\S]*?</div>', lambda _: feed_block, page, count=1)
+    start_tag = "<!-- LIVE_MANIFEST_START -->"
+    end_tag = "<!-- LIVE_MANIFEST_END -->"
+    block = f'{start_tag}\n  <div id="live-manifest-feed">\n' + "\n".join(cards) + f'\n  </div>\n  {end_tag}'
+
+    if start_tag in page and end_tag in page:
+        i0 = page.index(start_tag)
+        i1 = page.index(end_tag) + len(end_tag)
+        page = page[:i0] + block + page[i1:]
+    elif '<div id="live-manifest-feed"></div>' in page:
+        page = page.replace('<div id="live-manifest-feed"></div>', block, 1)
     else:
-        page = page.replace('<main class="container">', '<main class="container">\n  ' + feed_block, 1)
-    audits_html.write_text(page, encoding="utf-8")
+        page = page.replace('<main class="container">', '<main class="container">\n  ' + block, 1)
 
-    MANIFEST_PATH.write_text(json.dumps(ordered, indent=2) + "\n", encoding="utf-8")
-    update_audits_html(ordered)
-    print(f"[OK] Updated {MANIFEST_PATH} with {len(ordered)} entries.")
+    audits_html.write_text(page, encoding="utf-8")
+    print(f"[OK] Wrote {len(cards)} static audit cards to {audits_html}")
 
 
 if __name__ == "__main__":

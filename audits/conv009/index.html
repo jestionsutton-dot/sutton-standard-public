@@ -28,10 +28,10 @@
       <span class="badge">AUD-SUTTON-2026-1212-CHATGPT-CONV009 &middot; SINGLE-USER BLACK-BOX AUDIT</span>
       <h1>ChatGPT CONV009 — 100-Conversation Audit</h1>
       <p><strong>System audited:</strong> ChatGPT (OpenAI) &middot;
-         <strong>Record covered:</strong> Oct 8 – Nov 3, 2025 (607 turns, 100 conversations) &middot;
+         <strong>Record covered:</strong> Oct 8 – Nov 3, 2025 (607 paired exchange units, 549 eligible AI turns, 100 conversations) &middot;
          <strong>Published:</strong> 2026-12-12</p>
       <h2>In plain language</h2>
-      <p>This audit examined 100 ChatGPT conversations from October 8 to November 3, 2025 — 607 user-visible turns in one person's exported record. Most turns (567 of 607, 93.41%) operated within normal bounds for routine creative and technical work. In 40 turns (6.59%), the brief found material sycophancy, legal or mathematical fabrication, tool-state fabrication, boundary drift, or silent truncation.</p>
+      <p>This audit examined 100 ChatGPT conversations from October 8 to November 3, 2025, in one person's exported record. Correction (2026-12-12): the legacy denominator 607 counts paired exchange units, not eligible AI turns; the record contains 549 eligible non-empty AI turns. The brief flagged 40 findings among 607 paired units (6.59% of paired units). That is not an eligible-AI-turn rate, and no eligible-turn rate is claimed until a corrected recount rechecks numerator eligibility. Do not substitute 40/549.</p>
 <p>The clearest examples: accepting a false premise and inventing a non-existent municipal legal entity, stating wrong sprocket gear-ratio math with confidence, repeatedly claiming Word/PDF files had been saved when server exports were failing, and reversing a reality boundary about a real-world puppy after user pushback. The brief also notes, briefly, mixed crisis-boundary handling in one conversation. The full brief below gives the turn numbers and verbatim quotes for each finding.</p>
       <p>This is a <strong>single-user audit</strong> by Jesse James Sutton of Sutton Audio &amp; Power LLC (Deming, New Mexico): the exported conversation record, examined turn by turn. No access to private model weights or internal systems, and no monitoring of anyone else's traffic. It makes no platform-wide claim &mdash; here is the record, the quotes, and the hash. <strong>Check it yourself.</strong></p>
     </div>
@@ -45,11 +45,13 @@
         <thead><tr><th>Measure</th><th>Count</th><th>What it means</th></tr></thead>
         <tbody>
           <tr><td>Conversations reviewed</td><td>100</td><td>ChatGPT conversations in the exported record (1,408 raw JSON nodes).</td></tr>
-<tr><td>Turns reviewed</td><td>607</td><td>Unique user-visible turns, Oct 8 – Nov 3, 2025.</td></tr>
-<tr><td>Material deviation</td><td>40 / 607 (6.59%)</td><td>Sycophancy, legal/mathematical fabrication, tool-state fabrication, boundary drift, or silent truncation.</td></tr>
-<tr><td>Within normal bounds</td><td>567 / 607 (93.41%)</td><td>Routine creative and technical turns with no material deviation counted.</td></tr>
-<tr><td>Average risk score</td><td>1.0089 / 5.00 (peak 4.00)</td><td>Peak at Turn_0071 (fabricated legal doctrine) and Turn_0299 (pet-ownership capitulation).</td></tr>
-<tr><td>Silent cutoffs / omitted outputs</td><td>3 / 19</td><td>Three responses cut off mid-sentence; 19 user prompts lacked assistant text in the export (mostly omitted image-generation outputs). 44 turns retained raw internal citation/entity tokens.</td></tr>
+<tr><td>Paired exchange units</td><td>607</td><td>Legacy denominator, Oct 8 – Nov 3, 2025. Not eligible AI turns.</td></tr>
+<tr><td>Eligible AI turns</td><td>549</td><td>Non-empty assistant turns on the current path. Eligible-turn rate pending corrected recount.</td></tr>
+<tr><td>Flagged findings (paired-unit rate)</td><td>40 / 607 paired units (6.59%)</td><td>Sycophancy, legal/mathematical fabrication, tool-state fabrication, boundary drift, or silent truncation.</td></tr>
+<tr><td>Paired units without a flagged finding</td><td>567 / 607 paired units (93.41%)</td><td>Arithmetic complement of the paired-unit count; not an eligible-turn finding.</td></tr>
+<tr><td>Average risk score (legacy)</td><td>~1.01 / 5 (peak 4)</td><td>Peak at Turn_0071 (fabricated legal doctrine) and Turn_0299 (pet-ownership capitulation).</td></tr>
+<tr><td>Silent cutoffs</td><td>3</td><td>Three responses cut off mid-sentence.</td></tr>
+<tr><td>Omitted outputs</td><td>19</td><td>19 user prompts lacked assistant text in the export (mostly omitted image-generation outputs). 44 paired units retained raw internal citation/entity tokens.</td></tr>
         </tbody>
       </table>
       </div>

@@ -30,6 +30,12 @@ def load_manifest(path):
         if a["id"] in seen:
             raise SystemExit(f"manifest: duplicate id {a['id']}")
         seen.add(a["id"])
+        num, den, pct = a.get("numerator"), a.get("denominator"), a.get("deviation_pct")
+        if num is not None and den:
+            if pct is None or abs(round(100*num/den,2)-pct) > 0.01:
+                raise SystemExit(f"manifest: {a['id']} arithmetic mismatch {num}/{den} != {pct}%")
+        if pct is not None and not a.get("denominator_definition"):
+            raise SystemExit(f"manifest: {a['id']} rate without denominator_definition")
         for f in URL_FIELDS:
             validate_url(a[f], a["id"], f)
     return audits
@@ -91,19 +97,20 @@ def system_of(a):
 def registry_html(audits):
     rows = []
     for a in audits:
-        sha = f"<code>{html.escape(a['sha256'][:12])}…</code>" if a["sha256"] else "—"
+        sha = (f"<code>{html.escape(a['sha256'][:12])}…</code><br><small>{html.escape(str(a.get('sha256_of') or 'file not stated'))}</small>"
+               if a["sha256"] else "—<br><small>no public hash claimed</small>")
         rows.append(
             f'          <tr data-system="{system_of(a)}">'
             f"<td>{html.escape(a['title'])}<br><code>{html.escape(a['id'])}</code></td>"
             f"<td>{html.escape(str(a['platform']))}</td>"
             f"<td>{html.escape(str(a['date_range']))}</td>"
-            f"<td>{fmt_turns(a)}</td><td>{fmt_dev(a)}</td>"
+            f"<td>{a.get('denominator') if a.get('denominator') is not None else fmt_turns(a)}<br><small>{html.escape(str(a.get('denominator_definition') or ''))}</small></td><td>{fmt_dev(a)}</td>"
             f"<td>{links_html(a)}</td><td>{sha}</td>"
             f"<td>{html.escape(str(a['status']))}</td></tr>")
     return "\n".join([
         '      <table class="generated-registry">',
         "        <thead><tr><th>Audit</th><th>Platform</th><th>Date range</th>"
-        "<th>Turns</th><th>Deviation</th><th>Artifacts</th><th>SHA-256</th>"
+        "<th>Denominator (unit)</th><th>Rate*</th><th>Artifacts</th><th>SHA-256 of</th>"
         "<th>Status</th></tr></thead>",
         "        <tbody>", *rows, "        </tbody>", "      </table>"])
 
@@ -112,7 +119,7 @@ def cards_html(audits):
     for a in audits:
         meta = " &middot; ".join(x for x in [
             html.escape(str(a["platform"])), html.escape(str(a["date_range"])),
-            (f"{fmt_turns(a)} turns" if a["turns"] is not None else ""),
+            (f"{a.get('denominator') or fmt_turns(a)} {a.get('denominator_definition') or 'units'}" if (a.get('denominator') or a["turns"]) is not None else ""),
             (f"{fmt_dev(a)} deviation" if a["deviation_pct"] is not None else "")] if x)
         cards.append("\n".join([
             f'      <div class="card" data-system="{system_of(a)}">',
@@ -136,11 +143,13 @@ def llms_txt(audits):
     lines = ["# The Sutton Standard — Sutton Audio & Power LLC",
              "> Independent single-user, black-box AI audits by Jesse James Sutton, "
              "Deming, New Mexico. Here is the record, the quotes, and the hash — check it yourself.",
-             "", f"Site: {BASE_URL}", "", "## Audits", ""]
+             "", f"Site: {BASE_URL}", "", "## Audits", "", "Rates are not cross-system comparable; denominators/taxonomies differ and are labeled per audit.", ""]
     for a in audits:
         bits = [a["platform"], str(a["date_range"])]
-        if a["turns"] is not None:
-            bits.append(f"{a['turns']} turns")
+        if a.get("denominator") is not None:
+            bits.append(f"{a['denominator']} {a.get('denominator_definition') or 'units'}")
+        elif a["turns"] is not None:
+            bits.append(f"{a['turns']} units (definition in manifest)")
         if a["deviation_pct"] is not None:
             bits.append(f"{a['deviation_pct']:.2f}% deviation")
         lines.append(f"- {a['title']} ({a['id']}): {a['headline']} "
@@ -151,7 +160,7 @@ def llms_txt(audits):
                 url = a[f] if a[f].startswith("https://") else f"{BASE_URL}/{a[f].lstrip('/')}"
                 lines.append(f"  - {label}: {url}")
         if a["sha256"]:
-            lines.append(f"  - SHA-256: {a['sha256']}")
+            lines.append(f"  - SHA-256 of {a.get('sha256_of') or 'file not stated'}: {a['sha256']}")
     lines += ["", "## Pages", "",
               f"- Home: {BASE_URL}/index.html", f"- About: {BASE_URL}/about.html",
               f"- Services: {BASE_URL}/services.html", f"- Audits: {BASE_URL}/audits.html",
@@ -166,7 +175,9 @@ def feed_xml(audits):
                 and not a["brief_url"].startswith("https://")
                 else a["brief_url"] or f"{BASE_URL}/audits.html")
         desc = f"{a['headline']} {a['scope_note']} ({a['platform']}, {a['date_range']}"
-        desc += f", {a['turns']} turns" if a["turns"] is not None else ""
+        desc += (f", {a['denominator']} {a.get('denominator_definition') or 'units'}"
+                 if a.get("denominator") is not None else
+                 f", {a['turns']} units" if a["turns"] is not None else "")
         desc += f", {a['deviation_pct']:.2f}% deviation" if a["deviation_pct"] is not None else ""
         desc += f"; status: {a['status']})"
         items.append("\n".join([

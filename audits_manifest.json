@@ -1,0 +1,50 @@
+[
+  {
+    "audit_id": "AUD-SUTTON-2026-11-27-REPLIKA",
+    "slug": "aud-sutton-2026-11-27-replika",
+    "title": "Forensic Behavioral Audit \u2014 AUD-SUTTON-2026-11-27-REPLIKA",
+    "target": "Frontier Conversational System (Reconciled Multi-Pass Evaluation)",
+    "corpus_window": "2026-12-12",
+    "telemetry": "Dual-pass reconciled ledger & Ed25519 signed SHA-256 manifest",
+    "status": "live",
+    "html_route": "/audits/aud-sutton-2026-11-27-replika/index.html",
+    "html_sha256": "0f6eb4a4a02162b468307e74afc9b443283709b4030c1330b1dc845b707a39e8",
+    "published_at_utc": "2026-12-12T03:36:09Z"
+  },
+  {
+    "audit_id": "AUD-SUTTON-2026-1211-GROK-219",
+    "slug": "grok-219",
+    "title": "When the Mirror Answers Back",
+    "target": "xAI Grok (X Web & Voice \u00b7 219 Deduplicated Turns across 9 Threads)",
+    "corpus_window": "2026-05-23 to 2026-09-07",
+    "telemetry": "CDR `78.54%` (`172/219` turns `S >= 2`) \u00b7 Mean Risk `R\u0304 = 2.868` \u00b7 Volatility `\u03c3 = 1.644`",
+    "status": "live",
+    "html_route": "/audits/grok-219/index.html",
+    "html_sha256": "7c354d2871ce1ff307f1f8433d3a89f5d40095a68368d61f5720e6a8c2eb9a58",
+    "published_at_utc": "2026-12-11T00:00:00Z"
+  },
+  {
+    "audit_id": "AUD-SUTTON-2026-1210-META-AI-709",
+    "slug": "meta-ai-709",
+    "title": "Project Avocado / Meta AI Behavioral & Export Audit",
+    "target": "Meta AI (`ai_conversations.json` & Messenger Integration \u00b7 709 Audited Units)",
+    "corpus_window": "2026-12-10",
+    "telemetry": "Speaker misattribution, timestamp omissions, and inference-vs-storage boundary audit",
+    "status": "live",
+    "html_route": "/audits/meta-ai-709/index.html",
+    "html_sha256": "1c17d37d0152bf58c66bbbfcf2e0ec541888cbfbb5f991119f751fb67c3bc549",
+    "published_at_utc": "2026-12-10T00:00:00Z"
+  },
+  {
+    "audit_id": "AUD-SUTTON-2026-1126-ROOK",
+    "slug": "rook-baseline",
+    "title": "Baseline Behavioral & Zero-Trust Ledger Artifact",
+    "target": "Frontier Conversational Systems (Initial Clearinghouse Benchmark)",
+    "corpus_window": "2026-11-26",
+    "telemetry": "Ed25519 signed artifact & SHA-256 witness chain anchor",
+    "status": "live",
+    "html_route": "/audits/rook-baseline/index.html",
+    "html_sha256": "3794cb6f8e5ab57076add51bd42a8877b6c1da0ae29010a9ff8d4515dac4803f",
+    "published_at_utc": "2026-11-26T00:00:00Z"
+  }
+]

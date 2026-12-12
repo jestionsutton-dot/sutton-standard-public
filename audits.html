@@ -24,6 +24,7 @@
     </div>
   </header>
   <main class="container">
+  <div id="live-manifest-feed"></div>
     <div class="card">
       <span class="badge">PUBLIC CLEARINGHOUSE REGISTRY</span>
       <h1>Published Audit Artifacts &amp; Cryptographic Verification</h1>
@@ -85,5 +86,41 @@ print("VERIFIED: Ed25519 signature matches AUD-SUTTON-2026-11-26-ROOK_SHA256_MAN
       <a href="https://github.com/jestionsutton-dot/sutton-standard-public" target="_blank" rel="noopener noreferrer">Public Ledger Repository</a>
     </div>
   </footer>
+
+<script>
+(async function loadClearinghouseManifest() {
+  const mount = document.getElementById("live-manifest-feed");
+  if (!mount) return;
+  try {
+    const res = await fetch("/audits_manifest.json", { cache: "no-store" });
+    if (!res.ok) return;
+    const entries = await res.json();
+    const dynamicEntries = entries.filter(
+      (e) => e.status === "live" && !e.audit_id.includes("ROOK")
+    );
+    mount.innerHTML = dynamicEntries.map((item) => `
+      <div class="card">
+        <span class="badge">PUBLIC // MANIFEST VERIFIED</span>
+        <h2>${item.title} — ${item.audit_id}</h2>
+        <p><strong>Target:</strong> ${item.target} &middot; <strong>Window:</strong> ${item.corpus_window}</p>
+        <p>${item.telemetry}</p>
+        <table>
+          <thead><tr><th>Route</th><th>Published (UTC)</th><th>HTML SHA-256 Anchor</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><a href="${item.html_route}">Open Audit Dossier &amp; Artifacts</a></td>
+              <td><code>${item.published_at_utc}</code></td>
+              <td><code>${(item.html_sha256 || "").slice(0, 16)}...</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    `).join("");
+  } catch (err) {
+    console.warn("Clearinghouse manifest fetch skipped:", err);
+  }
+})();
+</script>
+
 </body>
 </html>

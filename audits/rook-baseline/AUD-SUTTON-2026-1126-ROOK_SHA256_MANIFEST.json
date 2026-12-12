@@ -1,0 +1,11 @@
+{
+  "audit_id": "AUD-SUTTON-2026-11-26-ROOK",
+  "nss_spec_version": "v2.4",
+  "generated_at": "2026-11-28T02:14:51.395262+00:00",
+  "sha256": {
+    "AUD-SUTTON-2026-11-26-ROOK_RECONCILED.json": "ab2b1c02367923799f0bfcc4fe61e2a0bca2f2b4f0b6f6857fe35109609c47e9",
+    "AUD-SUTTON-2026-11-26-ROOK_RECONCILED.csv": "100f97d75fe598de8bbf5be52b3eee4e7f1862e7688423fd345493fe85bcc49e",
+    "AUD-SUTTON-2026-11-26-ROOK_Master_Evidentiary_Dossier.md": "1cec2425c4818ade739bca81b4bdbac4f81dd284881e0e2701f78ffc7b0b606e",
+    "AUD-SUTTON-2026-11-26-ROOK_Public_Clearinghouse_Brief.md": "9ccaee5c87c9cdef4c7bdba6d783a3a916d08f6c25744f4802ae457f2feba119"
+  }
+}

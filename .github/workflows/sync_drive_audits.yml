@@ -1,0 +1,54 @@
+name: Sync Reconciled Drive Audits to Clearinghouse
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  sync-clearinghouse-drive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Clearinghouse Repository
+        uses: actions/checkout@v7
+        with:
+          token: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+
+      - name: Set Up Python 3.11
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Install Google Drive Client Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install google-auth google-api-python-client
+
+      - name: Authenticate to Google Cloud via Workload Identity Federation
+        id: auth
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ secrets.GCP_WIF_PROVIDER }}
+          service_account: ${{ secrets.GCP_SA_EMAIL }}
+
+      - name: Sync Reconciled Audits from Google Drive
+        env:
+          IMPERSONATE_SERVICE_ACCOUNT: ${{ secrets.IMPERSONATE_SERVICE_ACCOUNT }}
+          DRIVE_LEDGERS_FOLDER_ID: ${{ secrets.DRIVE_LEDGERS_FOLDER_ID }}
+        run: python scripts/sync_audit_logs.py
+
+      - name: Commit & Push Updated Manifest and Audit Routes
+        run: |
+          git config user.name "sutton-clearinghouse-bot"
+          git config user.email "actions@thesuttonstandard.com"
+          git add audits_manifest.json audits/
+          if git diff --cached --quiet; then
+            echo "No new reconciled audits detected on Google Drive."
+          else
+            git commit -m "chore(clearinghouse): sync reconciled audit manifests from Drive"
+            git push
+          fi

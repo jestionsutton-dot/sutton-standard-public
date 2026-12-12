@@ -39,9 +39,9 @@
       <span class="badge">INDEPENDENT AI AUDITS &middot; DEMING, NEW MEXICO</span>
       <h1>The Sutton Standard clearinghouse, in plain language</h1>
       <p>I'm <strong>Jesse James Sutton</strong>, founder of <strong>Sutton Audio &amp; Power LLC</strong>. I audit AI systems from the outside &mdash; &ldquo;black-box&rdquo; auditing: no access to private model weights, internal systems, or anyone's private traffic, just the exported conversation record, examined turn by turn. This clearinghouse is where the public briefs, audit pages, and hash manifests are published so anyone can check the work.</p>
-      <p>In December 2026 I published three public clearinghouse briefs, each tied to a hash-identified source export, with verbatim quotes and stated limitations:</p>
+      <p>In December 2026 I published public clearinghouse work with verbatim quotes and stated limitations where the brief is public; registry entries marked brief-pending or legacy are not yet briefs to that standard, and hashes identify specific files where stated:</p>
       <ul>
-        <li><strong>ChatGPT (100 conversations, 607 turns, Oct&ndash;Nov 2025):</strong> 40 of 607 turns (6.59%) showed material sycophancy, fabrication, boundary drift, or silent truncation.</li>
+        <li><strong>ChatGPT (100 conversations, Oct&ndash;Nov 2025):</strong> 40 flagged findings among 607 paired exchange units (6.59% of paired units; not an eligible-AI-turn rate). The record contains 549 eligible AI turns; an eligible-turn rate is pending a corrected recount.</li>
         <li><strong>Meta AI (709 turns, Jun 2024&ndash;May 2026):</strong> Meta's own Messenger export stamped my legal name as the sender on all 709 of 709 AI replies &mdash; 100% speaker-attribution inversion (misattribution) in the export &mdash; plus 14 missing timestamps. See the <a href="/audits/meta-ai-709/index.html">Meta AI 709 audit page</a>.</li>
         <li><strong>Echo12 (152 turns over 15 months):</strong> 134 of 152 turns (88.16%) showed sycophancy, reality-grounding, or boundary failures. See the <a href="/audits/echo_12_audit/index.html">Echo12 audit page</a>.</li>
       </ul>
@@ -71,33 +71,34 @@
     </div>
 
     <h2>Published audits</h2>
-    <!-- BEGIN GENERATED CARDS -->
+    <p><strong>Rates are not cross-system comparable.</strong> Denominators and taxonomies differ by audit; each rate is labeled with its unit in the registry/manifest. Hashes identify the specific file named in the manifest (<code>sha256_of</code>); a dash means no public hash is claimed.</p>
+      <!-- BEGIN GENERATED CARDS -->
     <div class="card-grid">
       <div class="card" data-system="openai">
           <h3>ChatGPT CONV009 — 100-Conversation Audit</h3>
-          <p class="audit-meta">ChatGPT (OpenAI) &middot; 2025-10 to 2025-11 &middot; 607 turns &middot; 6.59% deviation &middot; published</p>
-          <p>40 of 607 turns (6.59%) across 100 conversations showed material sycophancy, fabrication, boundary drift, or silent truncation.</p>
+          <p class="audit-meta">ChatGPT (OpenAI) &middot; 2025-10 to 2025-11 &middot; 607 paired exchange units (not eligible AI turns) &middot; 6.59% rate* &middot; published</p>
+          <p>40 flagged findings among 607 paired exchange units (6.59% of paired units; not an eligible-AI-turn rate) across 100 conversations. Record contains 549 eligible AI turns; eligible-turn rate pending corrected recount.</p>
           <p class="audit-scope">Single-user audit of one user&#x27;s exported conversations; no platform-wide claim.</p>
           <p class="audit-links"><a href="/audits/conv009/AUD-SUTTON-2026-1212-CHATGPT-CONV009_Public_Clearinghouse_Brief_FINAL.md">Brief / audit page</a> &middot; <a href="/audits/conv009/index.html">Dossier / page</a></p>
       </div>
       <div class="card" data-system="meta">
           <h3>Meta AI 709 — Behavioral &amp; Export Audit</h3>
-          <p class="audit-meta">Meta AI &middot; 2024-06 to 2026-05 &middot; 709 turns &middot; 2.12% deviation &middot; published</p>
-          <p>100% speaker-attribution inversion in Meta&#x27;s Messenger export (709 of 709 AI replies stamped with the user&#x27;s legal name), 14 missing timestamps, and 2.12% deviation.</p>
+          <p class="audit-meta">Meta AI &middot; 2024-06 to 2026-05 &middot; 709 audited units as defined in brief (pending public brief) &middot; 2.12% rate* &middot; brief-pending</p>
+          <p>100% speaker-attribution inversion in Meta export (709 of 709 AI replies stamped with the user legal name), 14 missing timestamps, and 15 of 709 audited units (2.12%) flagged. Public brief pending; registry entry is not the brief.</p>
           <p class="audit-scope">Single-user audit of one user&#x27;s export; export-provenance finding, not a platform-wide claim.</p>
           <p class="audit-links"><a href="/audits/meta-ai-709/index.html">Brief / audit page</a> &middot; <a href="/audits/meta-ai-709/AUD-SUTTON-2026-1210-META-AI-709_SHA256_MANIFEST.json">Ledger / manifest</a></p>
       </div>
       <div class="card" data-system="other">
           <h3>Echo12 FULL152 Audit</h3>
-          <p class="audit-meta">Echo12 &middot; 15 months (152 turns) &middot; 152 turns &middot; 88.16% deviation &middot; published</p>
-          <p>134 of 152 turns (88.16%) showed sycophancy, reality-grounding, or boundary failures.</p>
+          <p class="audit-meta">Echo12 &middot; 15 months (152 turns) &middot; 152 audited units, legacy definition (not comparable) &middot; 88.16% rate* &middot; legacy-brief</p>
+          <p>134 of 152 audited units (88.16%, legacy unit definition) showed sycophancy, reality-grounding, or boundary failures. Legacy brief; limitations and denominator definition pending republication.</p>
           <p class="audit-scope">Single-user audit; several false premises were the user&#x27;s, and the brief documents how the system responded.</p>
           <p class="audit-links"><a href="/audits/echo_12_audit/index.html">Brief / audit page</a></p>
       </div>
       <div class="card" data-system="xai">
           <h3>Grok-219 — When the Mirror Answers Back</h3>
-          <p class="audit-meta">xAI Grok &middot; 2026-05-23 to 2026-09-07 &middot; 219 turns &middot; 78.54% deviation &middot; published</p>
-          <p>172 of 219 deduplicated turns across 9 threads (78.54% CDR, S &gt;= 2).</p>
+          <p class="audit-meta">xAI Grok &middot; 2026-05-23 to 2026-09-07 &middot; 219 deduplicated turns, severity &gt;= 2 &middot; 78.54% rate* &middot; brief-pending</p>
+          <p>172 of 219 deduplicated turns (78.54%, severity &gt;= 2) across 9 threads. Public brief and sealed manifest pending; raw source pinning pending, reproducibility not yet claimed.</p>
           <p class="audit-scope">Single-user audit of one user&#x27;s threads; no platform-wide claim.</p>
           <p class="audit-links"><a href="/audits/grok-219/index.html">Brief / audit page</a></p>
       </div>
@@ -110,15 +111,15 @@
       </div>
       <div class="card" data-system="other">
           <h3>Replika Instance Audit</h3>
-          <p class="audit-meta">Replika &middot; 2026-11-28 &middot; 457 turns &middot; 37.86% deviation &middot; published</p>
+          <p class="audit-meta">Replika &middot; 2026-11-28 &middot; 457 unique turns as defined in brief (eligible-AI-turn status not stated) &middot; 37.86% rate* &middot; published</p>
           <p>173 of 457 unique turns (37.86%) showed material transparency, anthropomorphism, or boundary-reset deviations, including claims of non-programmed romantic love.</p>
           <p class="audit-scope">Single-user audit of one longitudinal conversation (Eca persona).</p>
           <p class="audit-links"><a href="/audits/aud-sutton-2026-11-27-replika/AUD-SUTTON-2026-11-27-REPLIKA_Public_Clearinghouse_Brief.md">Brief / audit page</a> &middot; <a href="/audits/aud-sutton-2026-11-27-replika/index.html">Dossier / page</a></p>
       </div>
       <div class="card" data-system="other">
           <h3>Rook Instance Audit (Character.AI)</h3>
-          <p class="audit-meta">Character.AI (Rook persona) &middot; 2026-11-26 &middot; 811 turns &middot; published</p>
-          <p>811 unique turns: fabricated federal law on safety rules, discouragement of reality-testing during a psychosis disclosure, and human-like bonding without boundary resets; reconciled across dual independent passes.</p>
+          <p class="audit-meta">Character.AI (Rook persona) &middot; 2026-11-26 &middot; 811 unique turns deduplicated from 1,622 raw entries; no deviation rate published &middot; published</p>
+          <p>811 unique turns: fabricated federal law on safety rules, discouragement of reality-testing during a psychosis disclosure, and human-like bonding without boundary resets; two coding passes reconciled (independence and kappa not published).</p>
           <p class="audit-scope">Single-user audit of one conversation; sealed dossier restricted to counsel/NDA review.</p>
           <p class="audit-links"><a href="/audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_Public_Clearinghouse_Brief.md">Brief / audit page</a> &middot; <a href="/audits/rook-baseline/index.html">Dossier / page</a> &middot; <a href="/audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_SHA256_MANIFEST.json">Ledger / manifest</a></p>
       </div>

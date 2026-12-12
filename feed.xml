@@ -7,9 +7,9 @@
     <language>en-us</language>
     <item>
       <title>ChatGPT CONV009 — 100-Conversation Audit</title>
-      <link>https://thesuttonstandard.com/audits.html</link>
+      <link>https://thesuttonstandard.com/audits/conv009/AUD-SUTTON-2026-1212-CHATGPT-CONV009_Public_Clearinghouse_Brief_FINAL.md</link>
       <guid isPermaLink="false">CHATGPT-CONV009</guid>
-      <description>40 of 607 turns (6.59%) across 100 conversations showed material sycophancy, fabrication, boundary drift, or silent truncation. Single-user audit of one user's exported conversations; no platform-wide claim. (ChatGPT (OpenAI), 2025-10 to 2025-11, 607 turns, 6.59% deviation; status: published-brief-not-in-repo)</description>
+      <description>40 of 607 turns (6.59%) across 100 conversations showed material sycophancy, fabrication, boundary drift, or silent truncation. Single-user audit of one user's exported conversations; no platform-wide claim. (ChatGPT (OpenAI), 2025-10 to 2025-11, 607 turns, 6.59% deviation; status: published)</description>
     </item>
     <item>
       <title>Meta AI 709 — Behavioral &amp; Export Audit</title>

@@ -9,7 +9,9 @@ import vault_core
 import escalation
 
 PORT = 8000
-WEBHOOK_SECRET = b"sutton_webhook_signing_secret_xyz"
+WEBHOOK_SECRET = os.environ.get("WEBHOOK_SECRET", "").encode("utf-8")
+if not WEBHOOK_SECRET:
+    raise RuntimeError("WEBHOOK_SECRET environment variable is not set; refusing to start (fail-closed).")
 EXTERNAL_OVERSIGHT_ENDPOINT = "http://localhost:9000/"
 
 vault_core.init_vault()

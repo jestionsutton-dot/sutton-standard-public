@@ -1,11 +1,14 @@
 import hmac
+import os
 import hashlib
 import json
 import urllib.request
 import urllib.error
 from datetime import datetime, timezone
 
-WEBHOOK_SECRET = b"sutton_webhook_signing_secret_xyz"
+WEBHOOK_SECRET = os.environ.get("WEBHOOK_SECRET", "").encode("utf-8")
+if not WEBHOOK_SECRET:
+    raise RuntimeError("WEBHOOK_SECRET environment variable is not set; refusing to start (fail-closed).")
 
 def dispatch_circuit_breaker_alert(target_url: str, evaluation_id: str, block_index: int, vector_class: str, witness_hash: str, latent_delta: float, roundtrip_ms: float):
     """

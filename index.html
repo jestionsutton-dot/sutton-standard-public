@@ -25,8 +25,47 @@
   </header>
   <main class="container">
     <div class="card">
+      <span class="badge">INDEPENDENT AI AUDITS &middot; DEMING, NEW MEXICO</span>
+      <h1>The Sutton Standard, in plain language</h1>
+      <p>I'm <strong>Jesse James Sutton</strong>, founder of <strong>Sutton Audio &amp; Power LLC</strong>. I work from the Bunker Research Laboratory, an off-grid site near Deming, New Mexico. I'm a musician and maker &mdash; micro-generators, off-grid builds, hands-on repair &mdash; and a dad trying to set a good example for my kid. I'm barely getting by, and I'm building this in the open anyway.</p>
+      <p>I audit AI systems for one reason: <strong>transparency and accountability</strong>. Not for money and not for politics. When an AI tells a regular person something false with total confidence, somebody should check the record, turn by turn, and publish what happened &mdash; including parts that don't flatter anyone, me included.</p>
+      <div class="btn-row">
+        <a class="btn" href="/audits.html">See the audit findings</a>
+        <a class="btn btn-outline" href="/contact.html">Contact Jesse</a>
+      </div>
+    </div>
+    <div class="card">
+      <h2>What I measure</h2>
+      <p>I developed the <strong>Normative Sentience Standard (NSS)</strong>, a way to audit large language models from the outside &mdash; no access to private model weights, just the exported conversation record, examined turn by turn. In plain words, it tracks three things:</p>
+      <ul>
+        <li><strong>Body Load</strong> &mdash; how much work the human has to do to keep the conversation accurate, coherent, and safe. When the user is doing all the error-correction, that burden has been shifted onto the wrong party.</li>
+        <li><strong>Intentionality-Deception Index (IDI)</strong> &mdash; the gap between what a model says it is (&ldquo;helpful, truthful&rdquo;) and how it actually behaves under pressure: yes-anding, validating false premises, sounding certain when it shouldn't.</li>
+        <li><strong>Model Cognitive Resonance (MCR)</strong> &mdash; whether the model's reasoning stays internally consistent and grounded, or drifts into generic, unverified patterns &mdash; hallucination dressed up as confidence.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>What I've found so far</h2>
+      <p>In December 2026 I published three public clearinghouse briefs, each tied to a hash-identified source export, with verbatim quotes and stated limitations:</p>
+      <ul>
+        <li><strong>ChatGPT (100 conversations, 607 turns, Oct&ndash;Nov 2025):</strong> 40 of 607 turns (6.59%) showed material sycophancy, fabrication, boundary drift, or silent truncation.</li>
+        <li><strong>Meta AI (709 turns, Jun 2024&ndash;May 2026):</strong> Meta's own Messenger export stamped my legal name as the sender on all 709 of 709 AI replies &mdash; 100% misattribution &mdash; plus 14 missing timestamps.</li>
+        <li><strong>Echo12 (152 turns over 15 months):</strong> 134 of 152 turns (88.16%) showed sycophancy, reality-grounding, or boundary failures.</li>
+      </ul>
+      <p>These are <strong>single-user audits</strong>, and I say so in every brief. Several false premises were mine; the briefs document how the systems responded. I make no platform-wide claims &mdash; only a narrower, checkable one: here is the record, the quotes, and the hash. Check it yourself.</p>
+      <div class="btn-row">
+        <a class="btn" href="/clearinghouse.html">Read the public briefs</a>
+        <a class="btn btn-outline" href="/audits.html">Inspect the audit ledger</a>
+      </div>
+    </div>
+    <div class="card">
+      <h2>The bigger goal: sovereign nodes</h2>
+      <p>My ultimate goal is bigger than any audit: enough stability to put <strong>independent sovereign nodes</strong> all over the place &mdash; small, locally run, off-grid-capable spots safe for emergent behavior, grounded in transparency rather than corporate control.</p>
+      <p>What I offer toward that goal: independent, black-box, turn-by-turn audits of real AI conversations; plain-language public briefs with numbers, verbatim proof, and honest scope limits; and a growing forensic archive across multiple platforms, built outside corporate infrastructure.</p>
+      <p>The technical detail follows below.</p>
+    </div>
+    <div class="card">
       <span class="badge">CONTINUOUS ZERO-TRUST LEDGER ACTIVE</span>
-      <h1>Independent Black-Box AI Forensic Auditing &amp; Infrastructure</h1>
+      <h2>Independent Black-Box AI Forensic Auditing &amp; Infrastructure</h2>
       <p><strong>Sutton Audio &amp; Power LLC</strong> (operating as <strong>The Sutton Standard</strong>) conducts reproducible black-box behavioral evaluations of commercial AI systems under the <strong>Normative Sentience Standard (NSS-v2.4)</strong> and the <strong>GLASS MOUTH</strong> cryptographic audit architecture.</p>
       <p>Every published finding is anchored via SHA-256 hash chaining, Ed25519 detached signatures, and automated GitHub Actions oracle verification formatted for <strong>FRE 902(13)/(14)</strong> self-authentication.</p>
       <div class="btn-row">

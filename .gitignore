@@ -1,2 +1,33 @@
+# Secrets / environment (never commit real values)
+.env
+.env.*
+!.env.example
 clearinghouse.env
+*.env
+!*.env.example
+*.pem
+*.key
+credentials.json
+service-account*.json
+
+# Local databases (vault_registry.db was previously committed despite being listed here;
+# it must also be removed from the repo index - see SECURITY-FIXES.md)
 vault_registry.db
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store

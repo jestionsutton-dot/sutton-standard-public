@@ -6,7 +6,9 @@ import json
 import sys
 
 PORT = int(sys.argv[1]) if len(sys.argv) > 1 else 9000
-WEBHOOK_SECRET = b"sutton_webhook_signing_secret_xyz"
+WEBHOOK_SECRET = os.environ.get("WEBHOOK_SECRET", "").encode("utf-8")
+if not WEBHOOK_SECRET:
+    raise RuntimeError("WEBHOOK_SECRET environment variable is not set; refusing to start (fail-closed).")
 
 class ListenerHandler(http.server.BaseHTTPRequestHandler):
     def do_POST(self):

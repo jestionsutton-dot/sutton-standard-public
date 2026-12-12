@@ -85,7 +85,7 @@ if os.path.exists("update_live_witness.py"):
 
 # 4. Commit and push directly to GitHub Pages
 print("🚀 Pushing directly to live clearinghouse at thesuttonstandard.com...")
-subprocess.run(["git", "add", "index.html", "vault_registry.db", "witness_chain.json"], check=True)
+subprocess.run(["git", "add", "index.html", "witness_chain.json"], check=True)
 commit_msg = f"publish(live): stream block to thesuttonstandard.com [{int(time.time())}]"
 subprocess.run(["git", "commit", "-m", commit_msg], check=False)
 push_res = subprocess.run(["git", "push", "origin", "main"], capture_output=True, text=True)

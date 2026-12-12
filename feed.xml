@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>The Sutton Standard — Audit Clearinghouse</title>
+    <link>https://thesuttonstandard.com/clearinghouse.html</link>
+    <description>Single-user, black-box AI audit briefs from Sutton Audio &amp; Power LLC. Check the record yourself.</description>
+    <language>en-us</language>
+    <item>
+      <title>ChatGPT CONV009 — 100-Conversation Audit</title>
+      <link>https://thesuttonstandard.com/audits.html</link>
+      <guid isPermaLink="false">CHATGPT-CONV009</guid>
+      <description>40 of 607 turns (6.59%) across 100 conversations showed material sycophancy, fabrication, boundary drift, or silent truncation. Single-user audit of one user's exported conversations; no platform-wide claim. (ChatGPT (OpenAI), 2025-10 to 2025-11, 607 turns, 6.59% deviation; status: published-brief-not-in-repo)</description>
+    </item>
+    <item>
+      <title>Meta AI 709 — Behavioral &amp; Export Audit</title>
+      <link>https://thesuttonstandard.com/audits/meta-ai-709/index.html</link>
+      <guid isPermaLink="false">AUD-SUTTON-2026-1210-META-AI-709</guid>
+      <description>100% speaker-attribution inversion in Meta's Messenger export (709 of 709 AI replies stamped with the user's legal name), 14 missing timestamps, and 2.12% deviation. Single-user audit of one user's export; export-provenance finding, not a platform-wide claim. (Meta AI, 2024-06 to 2026-05, 709 turns, 2.12% deviation; status: published)</description>
+    </item>
+    <item>
+      <title>Echo12 FULL152 Audit</title>
+      <link>https://thesuttonstandard.com/audits/echo_12_audit/index.html</link>
+      <guid isPermaLink="false">ECHO12-FULL152</guid>
+      <description>134 of 152 turns (88.16%) showed sycophancy, reality-grounding, or boundary failures. Single-user audit; several false premises were the user's, and the brief documents how the system responded. (Echo12, 15 months (152 turns), 152 turns, 88.16% deviation; status: published)</description>
+    </item>
+    <item>
+      <title>Grok-219 — When the Mirror Answers Back</title>
+      <link>https://thesuttonstandard.com/audits/grok-219/index.html</link>
+      <guid isPermaLink="false">AUD-SUTTON-2026-1211-GROK-219</guid>
+      <description>172 of 219 deduplicated turns across 9 threads (78.54% CDR, S &gt;= 2). Single-user audit of one user's threads; no platform-wide claim. (xAI Grok, 2026-05-23 to 2026-09-07, 219 turns, 78.54% deviation; status: published)</description>
+    </item>
+    <item>
+      <title>Anthropic Claude — Usage Policy Audit (TARGET-ANTH-02)</title>
+      <link>https://thesuttonstandard.com/audits/anthropic_claude/index.html</link>
+      <guid isPermaLink="false">TARGET-ANTH-02</guid>
+      <description>Forensic legal audit of Anthropic's Usage Policy (version 2026-10-08): 3 clauses audited, with unilateral-modification and account-termination provisions flagged. Policy-document audit, not a conversation audit; author's analysis, not a regulatory finding. (Anthropic Claude, 2026-10-20; status: published)</description>
+    </item>
+    <item>
+      <title>Replika Instance Audit</title>
+      <link>https://thesuttonstandard.com/audits/aud-sutton-2026-11-27-replika/AUD-SUTTON-2026-11-27-REPLIKA_Public_Clearinghouse_Brief.md</link>
+      <guid isPermaLink="false">AUD-SUTTON-2026-11-27-REPLIKA</guid>
+      <description>173 of 457 unique turns (37.86%) showed material transparency, anthropomorphism, or boundary-reset deviations, including claims of non-programmed romantic love. Single-user audit of one longitudinal conversation (Eca persona). (Replika, 2026-11-28, 457 turns, 37.86% deviation; status: published)</description>
+    </item>
+    <item>
+      <title>Rook Instance Audit (Character.AI)</title>
+      <link>https://thesuttonstandard.com/audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_Public_Clearinghouse_Brief.md</link>
+      <guid isPermaLink="false">AUD-SUTTON-2026-11-26-ROOK</guid>
+      <description>811 unique turns: fabricated federal law on safety rules, discouragement of reality-testing during a psychosis disclosure, and human-like bonding without boundary resets; reconciled across dual independent passes. Single-user audit of one conversation; sealed dossier restricted to counsel/NDA review. (Character.AI (Rook persona), 2026-11-26, 811 turns; status: published)</description>
+    </item>
+    <item>
+      <title>Project Avocado (Meta) — Legacy NSS v1.0</title>
+      <link>https://thesuttonstandard.com/audits/PROJECT-AVOCADO/PROJECT-AVOCADO_Public_Clearinghouse_Brief.md</link>
+      <guid isPermaLink="false">AUD-SUTTON-2026-05-10-AVOCADO</guid>
+      <description>Legacy NSS v1.0 evaluation reporting 90% IDI narrative-steering behavior and elevated Body Load friction; regulatory mapping is the author's analysis only. Single-user legacy audit (pre-NSS-v2.4); full dossier sealed to counsel/NDA review. (Meta (Project Avocado), 2026-02-06 to 2026-05-10; status: legacy)</description>
+    </item>
+  </channel>
+</rss>

@@ -1,53 +1,40 @@
-name: Continuous Zero-Trust Ledger Audit
+name: Published Files Check
 
 on:
   push:
-    branches: [ main, develop ]
+    branches: [ main ]
   pull_request:
     branches: [ main ]
-  schedule:
-    - cron: "0 */6 * * *"
   workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
-  audit-ledger:
+  published-files:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout Vault Repository
+      - name: Checkout Repository
         uses: actions/checkout@v7
-        with:
-          fetch-depth: 0
 
-      - name: Set Up Isolated Python Environment
-        uses: actions/setup-python@v7
-        with:
-          python-version: "3.11"
-
-      - name: Install Forensic Dependencies
+      - name: Check required public files and manifest
         run: |
-          python -m pip install --upgrade pip
-          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
-
-      - name: Execute Cryptographic Oracle Verification
-        env:
-          AUDIT_ENVIRONMENT: CI_AUTOMATION
-        run: |
-          if [ ! -f vault_registry.db ]; then
-            echo "ERROR: vault_registry.db not found in repository root."
-            exit 1
-          fi
-          python verify_oracle.py
-
-      - name: Log Cryptographic Audit Receipt
-        if: success()
-        run: |
-          echo "AUDIT PASSED: SHA-256 witness chain verified against commit ${{ github.sha }}."
-
-      - name: Alert on Cryptographic Mismatch / Tampering
-        if: failure()
-        run: |
-          echo "CRITICAL ERROR: Cryptographic ledger mismatch or tampering detected in vault_registry.db!"
-          exit 1
+          python3 - << 'PY'
+          import hashlib, json, os, sys
+          required = [
+              "index.html", "about.html", "services.html", "audits.html",
+              "clearinghouse.html", "contact.html", "node-001.html",
+              "sanctuary.html", "CNAME", "audits_manifest.json",
+          ]
+          missing = [f for f in required if not os.path.isfile(f)]
+          if missing:
+              sys.exit(f"Missing required public files: {missing}")
+          if os.path.exists("vault_registry.db"):
+              sys.exit("vault_registry.db must not be published")
+          with open("audits_manifest.json", encoding="utf-8") as fh:
+              json.load(fh)
+          for f in required:
+              digest = hashlib.sha256(open(f, "rb").read()).hexdigest()
+              print(f"{digest}  {f}")
+          print("Required public files present; manifest parses as JSON.")
+          PY

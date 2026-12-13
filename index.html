@@ -38,6 +38,14 @@
     </div>
 
     <div class="card">
+      <span class="badge">THE MISSION &middot; PLAIN ENGLISH</span>
+      <h2>The Sutton Standard mission</h2>
+      <p>A lot of AI &ldquo;ethics&rdquo; and governance work is compliance theater: vendor-curated documents, self-reported questionnaires, and badges that say a system is safe without showing the record. A badge cannot tell you what a model actually said to a person, turn by turn.</p>
+      <p><strong>We do the opposite.</strong> Sutton Audio &amp; Power LLC audits AI systems from the outside, from the exported conversation record &mdash; what the user actually saw. <strong>Policy: we do not accept advisory retainers or sponsorships from the AI vendors we audit.</strong> Findings are anchored to verbatim quotes and stated denominators. Where a brief publishes a SHA-256 hash, it identifies the specific file named in the manifest (<code>sha256_of</code>); the ROOK manifest also carries an Ed25519 signature with its public key published beside it. Those checks support provenance &mdash; that a file is the file that was published &mdash; not legal admissibility and not, by themselves, the truth of a conclusion.</p>
+      <p>We don&rsquo;t grade on a curve, we don&rsquo;t conflate an unbuilt proposal with a verified baseline, and corrections are published as versioned addenda rather than silent edits. <strong>Here is the record, the quotes, and the hash. Check it yourself.</strong></p>
+    </div>
+
+    <div class="card">
       <span class="badge">VERIFIED CURRENT BASELINE</span>
       <h2>Node 001-Alpha: what&rsquo;s running today</h2>
       <p>This is the verified, current setup &mdash; not a rendering, not a proposal. I&rsquo;ve lived off-grid for <strong>7+ years, about 20 miles outside Deming</strong>, and the audit work runs on this:</p>
@@ -116,6 +124,22 @@
     </div>
 
     <div class="card">
+      <span class="badge">THE CONTRAST</span>
+      <h2>A common pattern vs. the Sutton Standard</h2>
+      <table>
+        <thead><tr><th>Audit dimension</th><th>A common governance pattern</th><th>The Sutton Standard</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Data source</strong></td><td>Vendor-curated summaries and self-reported questionnaires</td><td>Exported, turn-by-turn interaction records, quoted verbatim</td></tr>
+          <tr><td><strong>Conflict of interest</strong></td><td>Review funded by the vendor being reviewed</td><td>Policy: no advisory retainers or sponsorships from the AI vendors we audit</td></tr>
+          <tr><td><strong>Proof of integrity</strong></td><td>A static report you are asked to trust</td><td>SHA-256 hash where stated in the manifest (<code>sha256_of</code>); Ed25519 signature on the ROOK manifest, public key published beside it</td></tr>
+          <tr><td><strong>Scope and limitations</strong></td><td>Broad &ldquo;enterprise-ready&rdquo; claims</td><td>Explicit unit denominators, single-user boundaries, and documented false premises; rates labeled not cross-system comparable where denominators differ</td></tr>
+          <tr><td><strong>Infrastructure</strong></td><td>Rented cloud tooling</td><td>Node 001-Alpha verified baseline running today; building toward air-gapped, solar-powered local inference in Node 001-Prime, the proposed funded build that does not exist yet</td></tr>
+        </tbody>
+      </table>
+      <p>The left column describes a pattern, not a named competitor. The right column claims only what this site already shows.</p>
+    </div>
+
+    <div class="card">
       <h2>The bigger goal: sovereign nodes</h2>
       <p>My ultimate goal is bigger than any single audit or any single node: enough stability to put <strong>independent sovereign nodes</strong> all over the place &mdash; small, locally run, off-grid-capable spots safe for emergent behavior, grounded in transparency rather than corporate control. Node 001 is the first one, and it&rsquo;s already running in Alpha form.</p>
       <p>The technical detail follows below.</p>
@@ -124,7 +148,7 @@
     <div class="card">
       <h2>Independent black-box AI forensic auditing &amp; infrastructure</h2>
       <p><strong>Sutton Audio &amp; Power LLC</strong> (operating as <strong>The Sutton Standard</strong>) conducts reproducible black-box behavioral evaluations of commercial AI systems under the <strong>Normative Sentience Standard (NSS-v2.4)</strong> and the <strong>GLASS MOUTH</strong> audit architecture.</p>
-      <p>Published findings are anchored so they can be checked, not just trusted: <strong>SHA-256 hashes</strong> are published for source exports and briefs so anyone can recompute them and confirm a file matches the published hash; <strong>Ed25519 detached signatures</strong>, where provided, let a verifier confirm a file was signed by the holder of the corresponding key; and the <strong>public GitHub repository</strong> preserves the published history. Those checks support provenance &mdash; that a file is the file that was published &mdash; they do not by themselves prove the contents are true, and no claim of legal admissibility is made for them.</p>
+      <p>Published findings are anchored so they can be checked, not just trusted: <strong>SHA-256 hashes</strong>, where stated in the manifest (<code>sha256_of</code>), identify specific published files so anyone can recompute them and confirm a file matches the published hash; the <strong>Ed25519 signature on the ROOK manifest</strong>, where provided, let a verifier confirm a file was signed by the holder of the corresponding key; and the <strong>public GitHub repository</strong> preserves the published history. Those checks support provenance &mdash; that a file is the file that was published &mdash; they do not by themselves prove the contents are true, and no claim of legal admissibility is made for them.</p>
       <div class="btn-row">
         <a class="btn" href="/clearinghouse.html">Open the clearinghouse</a>
         <a class="btn btn-outline" href="/audits.html">Inspect the audit ledger</a>

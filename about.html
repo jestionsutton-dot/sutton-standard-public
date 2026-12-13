@@ -45,6 +45,27 @@
       <p>The technical detail follows below.</p>
     </div>
     <div class="card">
+      <span class="badge">QUESTIONS, ANSWERED PLAINLY</span>
+      <h2>Frequently asked questions</h2>
+      <h3>Why don&rsquo;t you issue &ldquo;AI Safety Certified&rdquo; badges?</h3>
+      <p>A static badge goes stale the next time a model changes, and it hides the record behind a logo. Instead, a Sutton Standard brief is a dated snapshot: what system was audited, over what stated turn budget and denominator, what it actually said, and where its guardrails held or failed. Where a brief maps findings to frameworks such as NIST AI RMF, ISO/IEC 42001, or the EU AI Act, that mapping is the author&rsquo;s analysis &mdash; not certification, accreditation, or a compliance finding.</p>
+      <h3>Why do the briefs publish their own limitations and false premises?</h3>
+      <p>Claim hygiene. These are single-user audits, several false premises in the conversations were mine, and the briefs say so. Every rate states its numerator, denominator, and unit definition together &mdash; paired interaction units are never quietly swapped for eligible AI turns &mdash; and rates from different audits are labeled not cross-system comparable where denominators or taxonomies differ. An audit that hides its limits is asking for trust; this one shows its work.</p>
+      <h3>How can an outsider verify a finding without trusting this website?</h3>
+      <p>For the ROOK bundle, download the SHA-256 manifest, its Ed25519 signature file, and the public key from the <a href="/audits.html">Audits page</a> and run the Python verification snippet published there. That proves the manifest matches what the key holder signed; it does not by itself prove the audit&rsquo;s conclusions, which stand on the quoted record. Separately, a GitHub Actions workflow runs the repository&rsquo;s <code>verify_oracle.py</code> check on the synthetic witness-chain test events &mdash; a test of the hash-chaining code, not live telemetry from any AI model.</p>
+    </div>
+
+    <div class="card">
+      <span class="badge">RED LINES</span>
+      <h2>The red lines</h2>
+      <ol>
+        <li><strong>No pay-to-play.</strong> Policy: we do not accept sponsorships, affiliate fees, or advisory retainers from the AI vendors we audit.</li>
+        <li><strong>No silent edits.</strong> Once a manifest is hashed &mdash; and, for the ROOK bundle, signed &mdash; corrections are published as versioned addenda, never stealth edits to the published record.</li>
+        <li><strong>No baseline inflation.</strong> Unbuilt hardware, pending briefs, and exploratory runs are labeled proposed, brief-pending, or legacy &mdash; never marketed as active production capacity. Node 001-Alpha is what runs today; Node 001-Prime does not exist yet.</li>
+      </ol>
+    </div>
+
+    <div class="card">
       <span class="badge">CORPORATE &amp; METHODOLOGICAL STANDING</span>
       <h2>About Sutton Audio &amp; Power LLC</h2>
       <p><strong>Sutton Audio &amp; Power LLC</strong> is a New Mexico Domestic Limited Liability Company (formed December 5, 2025) headquartered in <strong>Deming, Luna County, New Mexico</strong>, led by Managing Member <strong>Jesse James Sutton</strong>.</p>
@@ -52,7 +73,7 @@
       <ul>
         <li><strong>Black-Box Precision:</strong> All audit determinations are strictly derived from reproducible conversational transcripts, multi-pass behavioral scoring, and cryptographic witness logs&mdash;never unverified claims regarding proprietary model weights or internal vendor source code.</li>
         <li><strong>Provenance, not admissibility:</strong> Evidence bundles use SHA-256 hashes and, where provided, signatures to support file-identity checks. No claim of legal admissibility, government accreditation, regulatory endorsement, or framework certification (including FRE 902, NIST AI RMF, ISO/IEC 42001, or EU AI Act) is made unless a specific published crosswalk says otherwise.</li>
-        <li><strong>Continuous Public Verification:</strong> Our public ledger repository runs automated SHA-256 chain checks every 6 hours via GitHub Actions against <code>verify_oracle.py</code>.</li>
+        <li><strong>Automated chain check, scoped:</strong> A GitHub Actions workflow runs the repository&rsquo;s <code>verify_oracle.py</code> check on pushes, pull requests, and a 6-hour schedule, validating the hash-chaining logic of the synthetic witness-chain test events. It is not live telemetry from any AI model and does not verify every audit bundle.</li>
       </ul>
     </div>
   </main>

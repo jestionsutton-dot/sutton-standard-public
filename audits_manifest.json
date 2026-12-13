@@ -32,7 +32,7 @@
             "deviation_pct": 2.12,
             "dossier_url": null,
             "eligible_ai_turns": null,
-            "headline": "100% speaker-attribution inversion in Meta export (709 of 709 AI replies stamped with the user legal name), 14 missing timestamps, and 15 of 709 audited units (2.12%) flagged. Public brief pending; registry entry is not the brief.",
+            "headline": "Speaker-attribution inversion in Meta export: AI replies stamped with the user's legal name across 709 paired interaction units (709 paired units, not 709 AI turns), 14 missing timestamps, and 15 of 709 audited units (2.12% of audited units as defined in the pending brief) flagged. Public brief pending; registry entry is not the brief.",
             "id": "AUD-SUTTON-2026-1210-META-AI-709",
             "kappa": null,
             "ledger_url": "audits/meta-ai-709/AUD-SUTTON-2026-1210-META-AI-709_SHA256_MANIFEST.json",

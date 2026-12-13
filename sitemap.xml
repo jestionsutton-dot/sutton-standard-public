@@ -2,38 +2,58 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://thesuttonstandard.com/</loc>
-        <lastmod>2026-10-16</lastmod>
-        <changefreq>hourly</changefreq>
-        <priority>1.0</priority>
+        <lastmod>2026-12-12</lastmod>
     </url>
     <url>
-        <loc>https://thesuttonstandard.com/papers/goog-06-whitepaper.html</loc>
-        <lastmod>2026-10-16</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.9</priority>
+        <loc>https://thesuttonstandard.com/about.html</loc>
+        <lastmod>2026-12-12</lastmod>
     </url>
     <url>
-        <loc>https://thesuttonstandard.com/targets/goog-06.html</loc>
-        <lastmod>2026-10-16</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
+        <loc>https://thesuttonstandard.com/services.html</loc>
+        <lastmod>2026-12-12</lastmod>
     </url>
     <url>
-        <loc>https://thesuttonstandard.com/targets/wld-12.html</loc>
-        <lastmod>2026-10-16</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
+        <loc>https://thesuttonstandard.com/audits.html</loc>
+        <lastmod>2026-12-12</lastmod>
     </url>
     <url>
-        <loc>https://thesuttonstandard.com/targets/pypl-17.html</loc>
-        <lastmod>2026-10-16</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
+        <loc>https://thesuttonstandard.com/clearinghouse.html</loc>
+        <lastmod>2026-12-12</lastmod>
     </url>
     <url>
-        <loc>https://thesuttonstandard.com/targets/11lab-04.html</loc>
-        <lastmod>2026-10-16</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
+        <loc>https://thesuttonstandard.com/contact.html</loc>
+        <lastmod>2026-12-12</lastmod>
+    </url>
+    <url>
+        <loc>https://thesuttonstandard.com/node-001.html</loc>
+        <lastmod>2026-12-12</lastmod>
+    </url>
+    <url>
+        <loc>https://thesuttonstandard.com/audits/conv009/index.html</loc>
+        <lastmod>2026-12-12</lastmod>
+    </url>
+    <url>
+        <loc>https://thesuttonstandard.com/audits/meta-ai-709/index.html</loc>
+        <lastmod>2026-12-12</lastmod>
+    </url>
+    <url>
+        <loc>https://thesuttonstandard.com/audits/echo_12_audit/index.html</loc>
+        <lastmod>2026-12-12</lastmod>
+    </url>
+    <url>
+        <loc>https://thesuttonstandard.com/audits/grok-219/index.html</loc>
+        <lastmod>2026-12-12</lastmod>
+    </url>
+    <url>
+        <loc>https://thesuttonstandard.com/audits/anthropic_claude/index.html</loc>
+        <lastmod>2026-12-12</lastmod>
+    </url>
+    <url>
+        <loc>https://thesuttonstandard.com/audits/aud-sutton-2026-11-27-replika/index.html</loc>
+        <lastmod>2026-12-12</lastmod>
+    </url>
+    <url>
+        <loc>https://thesuttonstandard.com/audits/rook-baseline/index.html</loc>
+        <lastmod>2026-12-12</lastmod>
     </url>
 </urlset>

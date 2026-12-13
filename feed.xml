@@ -15,7 +15,7 @@
       <title>Meta AI 709 — Behavioral &amp; Export Audit</title>
       <link>https://thesuttonstandard.com/audits/meta-ai-709/index.html</link>
       <guid isPermaLink="false">AUD-SUTTON-2026-1210-META-AI-709</guid>
-      <description>100% speaker-attribution inversion in Meta export (709 of 709 AI replies stamped with the user legal name), 14 missing timestamps, and 15 of 709 audited units (2.12%) flagged. Public brief pending; registry entry is not the brief. Single-user audit of one user's export; export-provenance finding, not a platform-wide claim. (Meta AI, 2024-06 to 2026-05, 709 audited units as defined in brief (pending public brief), 2.12% rate; status: brief-pending; rates not cross-system comparable)</description>
+      <description>Speaker-attribution inversion in Meta export: AI replies stamped with the user's legal name across 709 paired interaction units (709 paired units, not 709 AI turns), 14 missing timestamps, and 15 of 709 audited units (2.12% of audited units as defined in the pending brief) flagged. Public brief pending; registry entry is not the brief. Single-user audit of one user's export; export-provenance finding, not a platform-wide claim. (Meta AI, 2024-06 to 2026-05, 709 audited units as defined in brief (pending public brief), 2.12% rate; status: brief-pending; rates not cross-system comparable)</description>
     </item>
     <item>
       <title>Echo12 FULL152 Audit</title>

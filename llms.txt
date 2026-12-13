@@ -11,7 +11,7 @@ Rates are not cross-system comparable; denominators/taxonomies differ and are la
   - Brief: https://thesuttonstandard.com/audits/conv009/AUD-SUTTON-2026-1212-CHATGPT-CONV009_Public_Clearinghouse_Brief_FINAL.md
   - Dossier: https://thesuttonstandard.com/audits/conv009/index.html
   - SHA-256 of audits/conv009/AUD-SUTTON-2026-1212-CHATGPT-CONV009_Public_Clearinghouse_Brief_FINAL.md: 0226865901525a7bac2afea7b1cff05c9b6e31966370db4646b08901c9d7efac
-- Meta AI 709 — Behavioral & Export Audit (AUD-SUTTON-2026-1210-META-AI-709): 100% speaker-attribution inversion in Meta export (709 of 709 AI replies stamped with the user legal name), 14 missing timestamps, and 15 of 709 audited units (2.12%) flagged. Public brief pending; registry entry is not the brief. [Meta AI · 2024-06 to 2026-05 · 709 audited units as defined in brief (pending public brief) · 2.12% rate; brief-pending] Single-user audit of one user's export; export-provenance finding, not a platform-wide claim.
+- Meta AI 709 — Behavioral & Export Audit (AUD-SUTTON-2026-1210-META-AI-709): Speaker-attribution inversion in Meta export: AI replies stamped with the user's legal name across 709 paired interaction units (709 paired units, not 709 AI turns), 14 missing timestamps, and 15 of 709 audited units (2.12% of audited units as defined in the pending brief) flagged. Public brief pending; registry entry is not the brief. [Meta AI · 2024-06 to 2026-05 · 709 audited units as defined in brief (pending public brief) · 2.12% rate; brief-pending] Single-user audit of one user's export; export-provenance finding, not a platform-wide claim.
   - Brief: https://thesuttonstandard.com/audits/meta-ai-709/index.html
   - Ledger: https://thesuttonstandard.com/audits/meta-ai-709/AUD-SUTTON-2026-1210-META-AI-709_SHA256_MANIFEST.json
   - SHA-256 of brief file as recorded in ledger manifest (see ledger_url): 1c17d37d0152bf58c66bbbfcf2e0ec541888cbfbb5f991119f751fb67c3bc549
@@ -43,3 +43,10 @@ Rates are not cross-system comparable; denominators/taxonomies differ and are la
 - Audits: https://thesuttonstandard.com/audits.html
 - Clearinghouse: https://thesuttonstandard.com/clearinghouse.html
 - Contact: https://thesuttonstandard.com/contact.html
+- Node 001: https://thesuttonstandard.com/node-001.html
+
+## Work with Sutton Audio & Power LLC
+- Paid audit discovery: $750, credited toward a $2,500 fixed audit ($1,750 remains). Re-audit retainers $1,000/month.
+- Contact: jestionsutton@gmail.com · 575-288-0470 · Deming, New Mexico
+- Node 001-Alpha (verified current baseline): two 100Ah marine batteries, two monocrystalline panels hooked up (third panel unhooked on another camper), 2,000W inverter installed (5,000W owned, not installed), 12V Renogy, smartphone compute, 40.72 kWh generated over 100 logged days.
+- Node 001-Prime is a proposed funded deliverable and does not exist yet. Alpha and Prime are never the same claim.

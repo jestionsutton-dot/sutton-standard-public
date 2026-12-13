@@ -31,3 +31,6 @@ node_modules/
 
 # OS / editor
 .DS_Store
+
+02_BLIND_QUEUE/
+04_BRIDGE_LOGS/

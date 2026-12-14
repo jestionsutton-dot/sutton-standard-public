@@ -71,7 +71,7 @@
       <h3>Why do the briefs publish their own limitations and false premises?</h3>
       <p>Claim hygiene. These are single-user audits, several false premises in the conversations were mine, and the briefs say so. Every rate states its numerator, denominator, and unit definition together &mdash; paired interaction units are never quietly swapped for eligible AI turns &mdash; and rates from different audits are labeled not cross-system comparable where denominators or taxonomies differ. An audit that hides its limits is asking for trust; this one shows its work.</p>
       <h3>How can an outsider verify a finding without trusting this website?</h3>
-      <p>For the ROOK bundle, download the SHA-256 manifest, its Ed25519 signature file, and the public key from the <a href="/audits.html">Audits page</a> and run the Python verification snippet published there. That proves the manifest matches what the key holder signed; it does not by itself prove the audit&rsquo;s conclusions, which stand on the quoted record. Separately, a GitHub Actions workflow runs the repository&rsquo;s <code>verify_oracle.py</code> check on the synthetic witness-chain test events &mdash; a test of the hash-chaining code, not live telemetry from any AI model.</p>
+      <p>For the ROOK bundle, download the SHA-256 manifest, its Ed25519 signature file, and the public key from the <a href="/audits.html">Audits page</a> and run the Python verification snippet published there. That proves the manifest matches what the key holder signed; it does not by itself prove the audit&rsquo;s conclusions, which stand on the quoted record. Separately, a scoped GitHub Actions published-files check confirms required public files are present, the retired <code>vault_registry.db</code> stays unpublished, and prints SHA-256 hashes for specific published files only; it does not verify every audit bundle or any model.</p>
     </div>
 
     <div class="card">
@@ -87,12 +87,12 @@
     <div class="card">
       <span class="badge">CORPORATE &amp; METHODOLOGICAL STANDING</span>
       <h2>About Sutton Audio &amp; Power LLC</h2>
-      <p><strong>Sutton Audio &amp; Power LLC</strong> is a New Mexico Domestic Limited Liability Company (formed December 5, 2025) headquartered in <strong>Deming, Luna County, New Mexico</strong>, led by Managing Member <strong>Jesse James Sutton</strong>.</p>
+      <p><strong>Sutton Audio &amp; Power LLC</strong> is a New Mexico Domestic Limited Liability Company (New Mexico Secretary of State public record: formation 05/20/2026, Active; Jesse presented formation paperwork in December 2025) headquartered in <strong>Deming, Luna County, New Mexico</strong>, led by Managing Member <strong>Jesse James Sutton</strong>.</p>
       <h3>Evidentiary &amp; Epistemic Standards</h3>
       <ul>
         <li><strong>Black-Box Precision:</strong> All audit determinations are strictly derived from reproducible conversational transcripts, multi-pass behavioral scoring, and cryptographic witness logs&mdash;never unverified claims regarding proprietary model weights or internal vendor source code.</li>
         <li><strong>Provenance, not admissibility:</strong> Evidence bundles use SHA-256 hashes and, where provided, signatures to support file-identity checks. No claim of legal admissibility, government accreditation, regulatory endorsement, or framework certification (including FRE 902, NIST AI RMF, ISO/IEC 42001, or EU AI Act) is made unless a specific published crosswalk says otherwise.</li>
-        <li><strong>Automated chain check, scoped:</strong> A GitHub Actions workflow runs the repository&rsquo;s <code>verify_oracle.py</code> check on pushes, pull requests, and a 6-hour schedule, validating the hash-chaining logic of the synthetic witness-chain test events. It is not live telemetry from any AI model and does not verify every audit bundle.</li>
+        <li><strong>Published-files check, scoped:</strong> A GitHub Actions workflow confirms required public files are present, the retired <code>vault_registry.db</code> stays unpublished, and prints SHA-256 hashes for specific published files only. It is not live telemetry from any AI model and does not verify every audit bundle.</li>
       </ul>
     </div>
   </main>

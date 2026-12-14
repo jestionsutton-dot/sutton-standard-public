@@ -50,7 +50,7 @@ Rates are not cross-system comparable; denominators/taxonomies differ and are la
 
 ## Work with Sutton Audio & Power LLC
 - Legal entity: Sutton Audio & Power LLC, New Mexico domestic LLC, Active; public SOS formation date 05/20/2026 (Jesse presented paperwork Dec 2025; public record used externally).
-- Paid audit discovery: $750, credited toward a $2,500 fixed audit ($1,750 remains). Re-audit retainers $1,000/month.
+- Paid audit discovery: $750, credited toward a $2,500 fixed audit ($1,750 remains). Quarterly re-audit subscription $1,000/month (client re-audit service; policy: no advisory retainers from AI vendors we audit).
 - Contact: jestionsutton@gmail.com · 575-288-0470 · Deming, New Mexico
 - Node 001-Alpha (verified current baseline): two 100Ah marine batteries, two monocrystalline panels hooked up (third panel unhooked on another camper), 2,000W inverter installed (5,000W owned, not installed), 12V Renogy, smartphone compute, 40.72 kWh generated over 100 logged days.
 - Node 001-Prime is a proposed funded deliverable and does not exist yet. Alpha and Prime are never the same claim.

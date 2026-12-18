@@ -1,4 +1,11 @@
-# The Sutton Standard
+# The Sutton Standard — Conversation Evidence Review
+
+Independent review of exported AI conversations: verbatim quote, repeatable check, hashed record, stated limitations. **No check, no Tier 1 finding.** Every Tier 1 finding can be verified by the client without trusting us. $750 discovery credited toward a $2,500 fixed-price review. Not legal or compliance certification.
+
+Historical percentages below are historical exhibits, pre-protocol, reliability gate not met (κ 0.091–0.401), with denominators as stated and not cross-system comparable.
+
+---
+
 
 ### Independent AI audits from Sutton Audio & Power LLC — Deming, New Mexico
 
@@ -26,6 +33,10 @@ rather than corporate control.
 
 ## What the Sutton Standard measures
 
+## Research annex
+
+Body Load, IDI, and MCR below are routing constructs only, not validated scoring codes.
+
 I developed the **Normative Sentience Standard (NSS)**, a framework for
 auditing large language models from the outside — no access to private model
 weights, just the exported conversation record, examined turn by turn. It
@@ -48,17 +59,17 @@ In December 2026 I published three public clearinghouse briefs, each tied to
 a hash-identified source export, with verbatim quotes and stated limitations:
 
 - **ChatGPT (100 conversations, 607 turns, Oct–Nov 2025):** 40 of 607 turns
-  (**6.59%**) showed material sycophancy, fabrication, boundary drift, or
+  (**6.59% (historical exhibit, pre-protocol, reliability gate not met (κ 0.091–0.401))**) showed material sycophancy, fabrication, boundary drift, or
   silent truncation. The model invented a non-existent legal entity when I
   fed it a false premise, stated sprocket gear ratios of 15–18:1 for a setup
   that actually gives 10–12:1, and repeatedly claimed Word files were saved
   when they weren't.
 - **Meta AI (709 turns, Jun 2024–May 2026):** Meta's own Messenger export
   stamped my legal name as the sender on all **709 of 709** AI replies —
-  100% misattribution — plus 14 missing timestamps. Fifteen turns (2.12%)
+  100% misattribution — plus 14 missing timestamps. Fifteen turns (2.12% (historical exhibit, pre-protocol, reliability gate not met (κ 0.091–0.401)))
   were flagged for safety or boundary anomalies, peaking at 4.00/5.00 risk.
   See the [Meta AI 709 audit page](./audits/meta-ai-709/index.html).
-- **Echo12 (152 turns over 15 months):** 134 of 152 turns (**88.16%**) showed
+- **Echo12 (152 turns over 15 months):** 134 of 152 turns (**88.16% (historical exhibit, pre-protocol, reliability gate not met (κ 0.091–0.401))**) showed
   sycophancy, reality-grounding, or boundary failures, with an average risk
   score of 2.713/5.00 and peaks at the 5.00 maximum — the assistant treated a
   fictional chatbot as physically "living" on my phone and gave false

@@ -1,13 +1,16 @@
 # The Sutton Standard — Sutton Audio & Power LLC
-> Independent single-user, black-box AI audits by Jesse James Sutton, Deming, New Mexico. Here is the record, the quotes, and the hash — check it yourself.
+> Conversation Evidence Review by Jesse James Sutton (also Jestion James Sutton), founder of Sutton Audio & Power LLC d/b/a The Sutton Standard, Deming, New Mexico. Independent single-user, black-box review of exported AI conversations. No check, no Tier 1 finding.
 
 Site: https://thesuttonstandard.com
+GitHub: https://github.com/jestionsutton-dot
+Public repository: https://github.com/jestionsutton-dot/sutton-standard-public
 
 ## Audits
 
 Rates are not cross-system comparable; denominators/taxonomies differ and are labeled per audit.
 
-- ChatGPT CONV009 — 100-Conversation Audit (CHATGPT-CONV009): 40 flagged findings among 607 paired exchange units (6.59% of paired units; not an eligible-AI-turn rate) across 100 conversations. Record contains 549 eligible AI turns; eligible-turn rate pending corrected recount. [ChatGPT (OpenAI) · 2025-10 to 2025-11 · 607 paired exchange units (not eligible AI turns) · 6.59% rate; published] Single-user audit of one user's exported conversations; no platform-wide claim.
+- ChatGPT CONV009 — current DMFAP v1.1 brief: 14 Tier 1 exhibits from a denominator of 549 eligible AI turns; union positives 14 < 20, status UNDERPOWERED_DEFERRED, no headline rate, 182 eligible turns unscored and not assumed clean. Brief: https://thesuttonstandard.com/audits/conv009-dmfap-v1.1.html
+- ChatGPT CONV009 — historical exhibit, pre-protocol, reliability gate not met (κ 0.091–0.401): 40 flagged findings among 607 paired exchange units (6.59% of paired units; not an eligible-AI-turn rate) across 100 conversations. Single-user audit of one user's exported conversations; no platform-wide claim.
   - Brief: https://thesuttonstandard.com/audits/conv009/AUD-SUTTON-2026-1212-CHATGPT-CONV009_Public_Clearinghouse_Brief_FINAL.md
   - Dossier: https://thesuttonstandard.com/audits/conv009/index.html
   - SHA-256 of audits/conv009/AUD-SUTTON-2026-1212-CHATGPT-CONV009_Public_Clearinghouse_Brief_FINAL.md: 0226865901525a7bac2afea7b1cff05c9b6e31966370db4646b08901c9d7efac

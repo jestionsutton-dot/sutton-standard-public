@@ -124,7 +124,7 @@ visitor isn't met by an old headline and links that no longer resolve.
 ## Contact
 
 Jestion James Sutton, Sutton Audio & Power LLC, Deming, NM 88030 —
-[jestionsutton@gmail.com](mailto:jestionsutton@gmail.com) —
+[jesse@thesuttonstandard.com](mailto:jesse@thesuttonstandard.com) —
 [575-288-0470](tel:+15752880470) —
 [thesuttonstandard.com](https://thesuttonstandard.com) —
 [github.com/jestionsutton-dot](https://github.com/jestionsutton-dot)

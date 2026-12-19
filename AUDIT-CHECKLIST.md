@@ -1,6 +1,6 @@
 # Audit Publish Checklist — One Audit, Start to Live
 
-**Sutton Audio & Power LLC — Jesse James Sutton, Deming, NM** · jestionsutton@gmail.com
+**Sutton Audio & Power LLC — Jesse James Sutton, Deming, NM** · jesse@thesuttonstandard.com
 
 Copy this file per audit. Tick boxes top to bottom. Don't skip ahead.
 If a box can't be ticked, stop and write why at the bottom.
@@ -70,7 +70,7 @@ Started:          ____________   Published: ____________   Live URL: ___________
 - [ ] Scope statement included verbatim (SOP-PUBLISHING.md §7)
 - [ ] Title, published name `AUD-SUTTON-YYYY-MMDD-PLATFORM`, publication date on brief
 - [ ] Version shown (`v1`, or `_v2`+ with "what changed" note at top — never overwrite published brief)
-- [ ] Contact shown: jestionsutton@gmail.com · Sutton Audio & Power LLC, Deming, NM
+- [ ] Contact shown: jesse@thesuttonstandard.com · Sutton Audio & Power LLC, Deming, NM
 - [ ] Method in plain language: blind queue → pass 1 → pass 2 → reconciled ledger
 - [ ] Limitations stated: single-user export, gaps in export, what was not reviewed
 - [ ] Spelling/grammar pass done; plain language, short sections

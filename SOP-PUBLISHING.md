@@ -2,7 +2,7 @@
 
 **Sutton Audio & Power LLC — Jesse James Sutton, Deming, NM**
 **Site:** thesuttonstandard.com · **Repo:** jestionsutton-dot/sutton-standard-public
-**Contact:** jestionsutton@gmail.com
+**Contact:** jesse@thesuttonstandard.com
 
 Plain rule: **Drive is where audit work happens. GitHub is where the public brief lives. Nothing goes public without Jesse approving the merge.**
 
@@ -53,7 +53,7 @@ Folder names above are the Drive `Forensic_Clearinghouse` folders. Note the two 
 
 ### Step 0 — Intake
 - [ ] Form response arrives → assign `AUD-YYYYMMDD-###` (see INTAKE-FORM-SPEC.md §5).
-- [ ] Reply from jestionsutton@gmail.com within 3 business days. Confirm: scope, price, consent, NDA.
+- [ ] Reply from jesse@thesuttonstandard.com within 3 business days. Confirm: scope, price, consent, NDA.
 - [ ] Pricing reminder: $750 discovery credited toward $2,500 fixed audit (~600 turns); $1,000/mo quarterly re-audit optional.
 - [ ] No files shared until NDA signed, if NDA was requested.
 
@@ -174,7 +174,7 @@ Example: `AUD-20261212-003`
 ## 7. Scope statement (include in every brief)
 
 ```text
-Scope: Independent audit by Sutton Audio & Power LLC (Jesse James Sutton, Deming, NM) of a single-user / single-account conversation export provided for review. Findings describe what appears in that export. This is not legal advice, not a certification, and not an evaluation of the provider's internal systems. Contact: jestionsutton@gmail.com
+Scope: Independent audit by Sutton Audio & Power LLC (Jesse James Sutton, Deming, NM) of a single-user / single-account conversation export provided for review. Findings describe what appears in that export. This is not legal advice, not a certification, and not an evaluation of the provider's internal systems. Contact: jesse@thesuttonstandard.com
 ```
 
 ---

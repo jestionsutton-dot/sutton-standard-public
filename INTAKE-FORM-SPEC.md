@@ -2,7 +2,7 @@
 
 **For:** Main agent to create verbatim in Google Forms. Do not improvise fields.
 **Owner:** Sutton Audio & Power LLC — Jesse James Sutton, Deming, NM
-**Contact:** jestionsutton@gmail.com
+**Contact:** jesse@thesuttonstandard.com
 **Site:** thesuttonstandard.com
 **Repo:** jestionsutton-dot/sutton-standard-public
 
@@ -33,9 +33,9 @@ How it works:
 
 Honest scope: This is an independent review of one person's / one account's conversation export. It is not legal advice, not a certification, not a safety guarantee, and not a review of a model's internal systems. Findings describe what is in the export you provide.
 
-Privacy: Conversation exports often contain personal data. Do NOT paste a full export into this form. Submit this request first. Jesse will reply from jestionsutton@gmail.com with a secure way to share files and next steps.
+Privacy: Conversation exports often contain personal data. Do NOT paste a full export into this form. Submit this request first. Jesse will reply from jesse@thesuttonstandard.com with a secure way to share files and next steps.
 
-Questions: jestionsutton@gmail.com
+Questions: jesse@thesuttonstandard.com
 ```
 
 ---
@@ -57,7 +57,7 @@ Types use Google Forms names. `Required = Yes` means turn Required on.
 - Label: `Email for reply`
 - Type: Short answer
 - Required: Yes
-- Help text: `Jesse replies from jestionsutton@gmail.com. Check spam if you don't hear back in 3 business days.`
+- Help text: `Jesse replies from jesse@thesuttonstandard.com. Check spam if you don't hear back in 3 business days.`
 - Validation: Email address (Response validation → Text → Email address)
 
 **Field 3**
@@ -268,7 +268,7 @@ Rules:
 ```text
 Thanks — your request is in.
 
-Jesse James Sutton (Sutton Audio & Power LLC, Deming, NM) will reply from jestionsutton@gmail.com, normally within 3 business days. Please do not send your conversation export until Jesse replies with sharing instructions.
+Jesse James Sutton (Sutton Audio & Power LLC, Deming, NM) will reply from jesse@thesuttonstandard.com, normally within 3 business days. Please do not send your conversation export until Jesse replies with sharing instructions.
 
 Reminder: $750 discovery is credited toward the $2,500 fixed audit (about 600 turns). No payment or work starts until scope and price are confirmed in writing. This audit is not legal advice or a certification.
 

@@ -21,7 +21,7 @@ Started:          ____________   Published: ____________   Live URL: ___________
 ## A. Intake and raw
 
 - [ ] Intake ID assigned (`AUD-YYYYMMDD-###`), row updated in response sheet
-- [ ] Scope + price confirmed in writing ($750 discovery credited / $2,500 fixed ~600 turns / $1,000/mo re-audit)
+- [ ] Scope + price confirmed in writing ($750 discovery credited / $4,950 standard ~600 turns / $1,000/mo re-audit)
 - [ ] Export received into `01_RAW_INTAKE/<intake-id>/`, original file untouched
 - [ ] Date received, file names/sizes, sender recorded
 - [ ] SHA-256 hashes of raw files saved as `hashes.txt` in raw folder

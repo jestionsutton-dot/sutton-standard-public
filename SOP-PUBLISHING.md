@@ -54,7 +54,7 @@ Folder names above are the Drive `Forensic_Clearinghouse` folders. Note the two 
 ### Step 0 — Intake
 - [ ] Form response arrives → assign `AUD-YYYYMMDD-###` (see INTAKE-FORM-SPEC.md §5).
 - [ ] Reply from jesse@thesuttonstandard.com within 3 business days. Confirm: scope, price, consent, NDA.
-- [ ] Pricing reminder: $750 discovery credited toward $2,500 fixed audit (~600 turns); $1,000/mo quarterly re-audit optional.
+- [ ] Pricing reminder: $750 discovery credited toward $4,950 standard Conversation Evidence Review (~600 turns); $1,000/mo quarterly re-audit optional.
 - [ ] No files shared until NDA signed, if NDA was requested.
 
 ### Step 1 — Raw intake → `01_RAW_INTAKE`

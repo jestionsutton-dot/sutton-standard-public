@@ -1,6 +1,6 @@
 # The Sutton Standard — Conversation Evidence Review
 
-Independent review of exported AI conversations: verbatim quote, repeatable check, hashed record, stated limitations. **No check, no Tier 1 finding.** Every Tier 1 finding can be verified by the client without trusting us. $750 discovery credited toward a $2,500 fixed-price review. Not legal or compliance certification.
+Independent review of exported AI conversations: verbatim quote, repeatable check, hashed record, stated limitations. **No check, no Tier 1 finding.** Every Tier 1 finding can be verified by the client without trusting us. $750 discovery credited toward a $4,950 standard Conversation Evidence Review. Not legal or compliance certification.
 
 Historical percentages below are historical exhibits, pre-protocol, reliability gate not met (κ 0.091–0.401), with denominators as stated and not cross-system comparable.
 

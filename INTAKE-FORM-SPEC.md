@@ -28,7 +28,7 @@ Sutton Audio & Power LLC (Deming, NM) offers independent, single-user audits of 
 
 How it works:
 1. $750 discovery — scoping call + sample review. Credited in full toward the audit if you proceed.
-2. $2,500 fixed audit — about 600 turns, reconciled ledger, published-style brief. Larger exports are quoted after discovery.
+2. $4,950 standard Conversation Evidence Review — about 600 turns, reconciled ledger, published-style brief. Larger exports are quoted after discovery.
 3. $1,000/mo quarterly re-audit — optional, for repeat checks over time.
 
 Honest scope: This is an independent review of one person's / one account's conversation export. It is not legal advice, not a certification, not a safety guarantee, and not a review of a model's internal systems. Findings describe what is in the export you provide.
@@ -137,7 +137,7 @@ Types use Google Forms names. `Required = Yes` means turn Required on.
   - `601–1,500 turns`
   - `Over 1,500 turns`
   - `Not sure`
-- Help text: `One turn = one user message + one AI reply. Rough guess is fine. $2,500 fixed audit covers about 600 turns; larger is quoted after discovery.`
+- Help text: `One turn = one user message + one AI reply. Rough guess is fine. $4,950 standard Conversation Evidence Review covers about 600 turns; larger is quoted after discovery.`
 
 ### Section 3 — Your concern
 
@@ -186,7 +186,7 @@ Types use Google Forms names. `Required = Yes` means turn Required on.
 - Required: Yes
 - Options:
   - `$750 discovery only (credited toward audit if I proceed)`
-  - `$2,500 fixed audit — about 600 turns (discovery included/credited)`
+  - `$4,950 standard Conversation Evidence Review — about 600 turns (discovery included/credited)`
   - `$1,000/mo quarterly re-audit (after an initial audit)`
   - `Larger / custom scope — quote after discovery`
   - `Not sure yet — help me choose in discovery`
@@ -270,7 +270,7 @@ Thanks — your request is in.
 
 Jesse James Sutton (Sutton Audio & Power LLC, Deming, NM) will reply from jesse@thesuttonstandard.com, normally within 3 business days. Please do not send your conversation export until Jesse replies with sharing instructions.
 
-Reminder: $750 discovery is credited toward the $2,500 fixed audit (about 600 turns). No payment or work starts until scope and price are confirmed in writing. This audit is not legal advice or a certification.
+Reminder: $750 discovery is credited toward the $4,950 standard Conversation Evidence Review (about 600 turns). No payment or work starts until scope and price are confirmed in writing. This audit is not legal advice or a certification.
 
 If this is an immediate safety emergency, contact local emergency services — this form is not monitored 24/7.
 ```

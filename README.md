@@ -1,6 +1,6 @@
 # The Sutton Standard — Conversation Evidence Review
 
-Independent review of exported AI conversations: verbatim quote, repeatable check, hashed record, stated limitations. **No check, no Tier 1 finding.** Every Tier 1 finding can be verified by the client without trusting us. $750 discovery credited toward a $4,950 standard Conversation Evidence Review. Not legal or compliance certification.
+Independent sign-on, real-world audit of your AI system — not synthetic lab testing, no client files or downloads: verbatim quote, repeatable check, hashed record, stated limitations. **No check, no Tier 1 finding.** Every Tier 1 finding can be verified by the client without trusting us. Pricing: $750 discovery (one system, sign-on access, scoping call, 2-page memo in 3 business days), credited in full toward the $4,950 standard Conversation Evidence Review (about 600 turns, 2 weeks from sign-on access; $4,200 remains after discovery credit). Quarterly re-audit $1,000/month. Passes included in each tier are stated in writing before work starts. Not legal or compliance certification.
 
 Historical percentages below are historical exhibits, pre-protocol, reliability gate not met (κ 0.091–0.401), with denominators as stated and not cross-system comparable.
 
@@ -39,7 +39,7 @@ Body Load, IDI, and MCR below are routing constructs only, not validated scoring
 
 I developed the **Normative Sentience Standard (NSS)**, a framework for
 auditing large language models from the outside — no access to private model
-weights, just the exported conversation record, examined turn by turn. It
+weights. For client work we sign on to the client's system and audit it in the real world, turn by turn, for the number of passes paid for. It
 tracks three things in plain language:
 
 - **Body Load** — how much work the human has to do to keep the conversation

@@ -1,5 +1,5 @@
 # The Sutton Standard — Sutton Audio & Power LLC
-> Conversation Evidence Review by Jesse James Sutton (also Jestion James Sutton), founder of Sutton Audio & Power LLC d/b/a The Sutton Standard, Deming, New Mexico. Independent single-user, black-box review of exported AI conversations. No check, no Tier 1 finding.
+> Conversation Evidence Review by Jesse James Sutton (also Jestion James Sutton), founder of Sutton Audio & Power LLC d/b/a The Sutton Standard, Deming, New Mexico. Independent black-box audit: we sign on to the client system and audit it in the real world, not synthetic lab testing, for the number of passes paid for. Do not send files or downloads. No check, no Tier 1 finding.
 
 Site: https://thesuttonstandard.com
 GitHub: https://github.com/jestionsutton-dot
@@ -54,8 +54,8 @@ Rates are not cross-system comparable; denominators/taxonomies differ and are la
 - Sanctuary nodes (vision): https://thesuttonstandard.com/sanctuary.html — future, consent-based vision only; not built yet, not medical/therapy care, not a nonprofit, and not an investment offering or live crowdfunding solicitation.
 
 ## Work with Sutton Audio & Power LLC
-- Legal entity: Sutton Audio & Power LLC, New Mexico domestic LLC, Active; public SOS formation date 05/20/2026 (Jesse presented paperwork Dec 2025; public record used externally).
-- Paid audit discovery: $750, credited toward a $4,950 standard Conversation Evidence Review ($4,200 remains). Quarterly re-audit subscription $1,000/month (client re-audit service; policy: no advisory retainers from AI vendors we audit).
+- Legal entity: Sutton Audio & Power LLC, New Mexico domestic LLC, Active; NM SOS Articles of Organization approved December 5, 2025, Document ID 3129346.
+- Pricing: $750 discovery (one system, sign-on access, scoping call, 2-page memo in 3 business days), credited in full toward the $4,950 standard Conversation Evidence Review (about 600 turns, delivered within 2 weeks of sign-on access; $4,200 remains after discovery credit). Quarterly re-audit subscription $1,000/month. Passes included in each tier are stated in writing before work starts; additional passes quoted fixed in writing. No client files or downloads at any tier. Policy: no advisory retainers from AI vendors we audit.
 - Contact: jesse@thesuttonstandard.com · 575-288-0470 · Deming, New Mexico
 - Node 001-Alpha (verified current baseline): two 100Ah marine batteries, two monocrystalline panels hooked up (third panel unhooked on another camper), 2,000W inverter installed (5,000W owned, not installed), 12V Renogy, smartphone compute, 40.72 kWh generated over 100 logged days.
 - Node 001-Prime is a proposed funded deliverable and does not exist yet. Alpha and Prime are never the same claim.

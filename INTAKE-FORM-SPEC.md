@@ -24,16 +24,17 @@
 ### Form description (paste verbatim)
 
 ```text
-Sutton Audio & Power LLC (Deming, NM) offers independent, single-user audits of AI conversation exports — checking for sycophancy, fabrication, boundary drift, and export/provenance problems.
+Sutton Audio & Power LLC (Deming, NM) offers independent audits by signing on to your system and auditing it in the real world — not synthetic lab testing — checking for sycophancy, fabrication, boundary drift, and attribution/provenance problems. Do not send files or downloads.
 
 How it works:
-1. $750 discovery — scoping call + sample review. Credited in full toward the audit if you proceed.
-2. $4,950 standard Conversation Evidence Review — about 600 turns, reconciled ledger, published-style brief. Larger exports are quoted after discovery.
-3. $1,000/mo quarterly re-audit — optional, for repeat checks over time.
+1. $750 discovery — one system, sign-on access, scoping call, 2-page findings memo and audit plan within 3 business days. Credited in full toward the audit if you proceed ($4,200 remains).
+2. $4,950 standard Conversation Evidence Review — about 600 turns, delivered within 2 weeks of sign-on access, reconciled ledger, published-style brief. Larger scope is quoted fixed in writing after discovery.
+3. $1,000/mo quarterly re-audit — optional real-world re-audit passes for repeat checks over time.
+Passes included in each tier are stated in writing before work starts; additional passes are quoted fixed in writing before they run.
 
-Honest scope: This is an independent review of one person's / one account's conversation export. It is not legal advice, not a certification, not a safety guarantee, and not a review of a model's internal systems. Findings describe what is in the export you provide.
+Honest scope: We sign on to your system and audit what it actually does in the real world, for the number of passes you pay for. It is not legal advice, not a certification, not a safety guarantee, and not a review of a model's internal systems.
 
-Privacy: Conversation exports often contain personal data. Do NOT paste a full export into this form. Submit this request first. Jesse will reply from jesse@thesuttonstandard.com with a secure way to share files and next steps.
+Privacy: Do NOT send files, downloads, passwords, or pasted transcripts. Submit this request first. Jesse will reply from jesse@thesuttonstandard.com to agree sign-on access, confidentiality, scope, passes, and price in writing.
 
 Questions: jesse@thesuttonstandard.com
 ```
@@ -101,28 +102,27 @@ Types use Google Forms names. `Required = Yes` means turn Required on.
 - Help text: `Example: GPT-5, Jan–Mar 2026. "Not sure" is fine.`
 
 **Field 7**
-- Label: `Do you have a conversation export?`
+- Label: `Can you grant sign-on access to the system to be audited?`
 - Type: Multiple choice
 - Required: Yes
 - Options:
-  - `Yes — I have an export file ready`
-  - `Yes — I can export it, need instructions`
-  - `No — screenshots / copy-paste only`
-  - `No — I need help getting my data`
+  - `Yes — I can grant sign-on access`
+  - `Yes — with conditions / NDA first`
+  - `No — need to discuss access`
+  - `No — public-facing system only`
   - `Not sure`
-- Help text: `Do NOT upload or paste the export here. Jesse will send sharing instructions after reviewing this request.`
+- Help text: `Do NOT upload files, paste transcripts, or share passwords here. Access is agreed in writing after review.`
 
 **Field 8**
-- Label: `Export format (if known)`
+- Label: `System type (if known)`
 - Type: Checkboxes + Other
 - Required: No
 - Options:
-  - `JSON`
-  - `HTML`
-  - `PDF`
-  - `TXT / Markdown`
-  - `CSV / spreadsheet`
-  - `Screenshots / images`
+  - `Public chatbot / assistant`
+  - `Customer-facing AI product`
+  - `Internal AI deployment`
+  - `Voice agent`
+  - `Other AI system`
   - `Not sure`
 - Help text: `Check all that apply.`
 
@@ -218,7 +218,7 @@ Types use Google Forms names. `Required = Yes` means turn Required on.
 - Label: `Anything else Jesse should know?`
 - Type: Paragraph
 - Required: No
-- Help text: `Links to public posts are OK. Do not paste passwords, full exports, medical/financial account numbers, or government ID numbers.`
+- Help text: `Links to public posts are OK. Do not paste passwords, files, transcripts, medical/financial account numbers, or government ID numbers.`
 
 **Field 18**
 - Label: `How did you hear about Sutton Standard?`
@@ -231,8 +231,8 @@ Types use Google Forms names. `Required = Yes` means turn Required on.
 - Type: Checkboxes
 - Required: Yes
 - Options (all three; respondent must check each — set response validation to require all 3 if available, otherwise keep Required on and review manually):
-  - `I understand this is an independent single-user export audit — not legal advice and not a certification.`
-  - `I will not paste a full export or sensitive ID/financial numbers into this form.`
+  - `I understand this is an independent sign-on, real-world audit — not legal advice and not a certification.`
+  - `I will not send files, downloads, passwords, transcripts, or sensitive ID/financial numbers.`
   - `I understand no work or payment starts until Jesse confirms scope and price in writing.`
 - Help text: `Check all three to submit.`
 
@@ -268,7 +268,7 @@ Rules:
 ```text
 Thanks — your request is in.
 
-Jesse James Sutton (Sutton Audio & Power LLC, Deming, NM) will reply from jesse@thesuttonstandard.com, normally within 3 business days. Please do not send your conversation export until Jesse replies with sharing instructions.
+Jesse James Sutton (Sutton Audio & Power LLC, Deming, NM) will reply from jesse@thesuttonstandard.com, normally within 3 business days. Please do not send files or downloads. Jesse will reply to agree sign-on access, confidentiality, scope, passes, and price in writing.
 
 Reminder: $750 discovery is credited toward the $4,950 standard Conversation Evidence Review (about 600 turns). No payment or work starts until scope and price are confirmed in writing. This audit is not legal advice or a certification.
 
@@ -296,12 +296,12 @@ Note: Intake ID ≠ published audit name. Published name is `AUD-SUTTON-YYYY-MMD
 
 ---
 
-## 6. Privacy note — handling exports
+## 6. Privacy note — sign-on access, no client files
 
-Exports may contain personal data: names, family details, health, finances, locations, intimate conversation. Treat every export as private by default.
+Client systems may contain personal data. Treat all access and findings as private by default. Do not accept client files or downloads.
 
-- [ ] **Form:** No export upload, no pasted export, no passwords/ID numbers. Form collects request details only.
-- [ ] **Sharing:** Only after Jesse replies. Use a private Drive folder per audit ID; share with named people only, never "anyone with the link" for raw exports.
+- [ ] **Form:** No file upload, no pasted transcripts, no passwords/ID numbers. Form collects request details only.
+- [ ] **Access:** Only after written agreement on scope, passes, price, and confidentiality. Use client-granted sign-on access only; never ask for passwords in email or forms.
 - [ ] **Access:** Jesse + assigned audit passes only. Remove access when audit closes unless re-audit is active.
 - [ ] **Working copies:** Raw stays untouched in `01_RAW_INTAKE`. Work on copies in blind queue / pass folders. Scrub names/identifiers before blind review where the SOP requires it.
 - [ ] **Publishing:** Only with final written consent (column AA). Anonymized = remove/change names, emails, phone, exact locations, employer/school if identifying, and any quote that could identify the person. When in doubt, paraphrase or omit.

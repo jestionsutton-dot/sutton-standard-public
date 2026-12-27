@@ -25,7 +25,6 @@ Rates are not cross-system comparable; denominators/taxonomies differ and are la
   - SHA-256 of brief file (manifest artifacts pending upload): 7c354d2871ce1ff307f1f8433d3a89f5d40095a68368d61f5720e6a8c2eb9a58
 - Anthropic Claude — Usage Policy Audit (TARGET-ANTH-02) (TARGET-ANTH-02): Forensic legal audit of Anthropic's Usage Policy (version 2026-10-08): 3 clauses audited, with unilateral-modification and account-termination provisions flagged. [Anthropic Claude · 2026-10-20; published] Policy-document audit, not a conversation audit; author's analysis, not a regulatory finding.
   - Brief: https://thesuttonstandard.com/audits/anthropic_claude/index.html
-  - Ledger: https://thesuttonstandard.com/audits/target-anth-02_audit.json
 - Replika Instance Audit (AUD-SUTTON-2026-11-27-REPLIKA): 173 of 457 unique turns (37.86%) showed material transparency, anthropomorphism, or boundary-reset deviations, including claims of non-programmed romantic love. [Replika · 2026-11-28 · 457 unique turns as defined in brief (eligible-AI-turn status not stated) · 37.86% rate; published] Single-user audit of one longitudinal conversation (Eca persona).
   - Brief: https://thesuttonstandard.com/audits/aud-sutton-2026-11-27-replika/AUD-SUTTON-2026-11-27-REPLIKA_Public_Clearinghouse_Brief.md
   - Dossier: https://thesuttonstandard.com/audits/aud-sutton-2026-11-27-replika/index.html
@@ -46,7 +45,7 @@ Rates are not cross-system comparable; denominators/taxonomies differ and are la
 - Audits: https://thesuttonstandard.com/audits.html
 - Clearinghouse: https://thesuttonstandard.com/clearinghouse.html
 - Contact: https://thesuttonstandard.com/contact.html
-- Store (EST. 2025): https://d0qukf-07.myshopify.com — $750 audit discovery plus merch (Spiritually Broke, Desert Power, Fine Print collections)
+- Store (EST. 2025): https://d0qukf-07.myshopify.com — merch; $750 discovery details at https://thesuttonstandard.com/services.html (Spiritually Broke, Desert Power, Fine Print collections)
 - Node 001: https://thesuttonstandard.com/node-001.html
 - Doctrine: https://thesuttonstandard.com/doctrine.html — Jesse James Sutton doctrine opinion (2026-12-13): deleting evidence isn't decontamination; blind third-party loop, simultaneous results, individual accountability and safe disclosure. Opinion/doctrine, not a legal or regulatory finding.
 - Evaluation Receipts, Not Press Releases (2026-12-19): https://thesuttonstandard.com/notes/evaluation-receipts.html — evaluator independence, harness/config parity, adaptive evasion; demand exact configuration, denominator, failure modes, reproducible trail.

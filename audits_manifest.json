@@ -155,8 +155,8 @@
             "platform": "Character.AI (Rook persona)",
             "rate_comparable_across_systems": false,
             "scope_note": "Single-user audit of one conversation; sealed dossier restricted to counsel/NDA review.",
-            "sha256": "3794cb6f8e5ab57076add51bd42a8877b6c1da0ae29010a9ff8d4515dac4803f",
-            "sha256_of": "brief file as recorded in SHA-256 manifest (see ledger_url)",
+            "sha256": "9ccaee5c87c9cdef4c7bdba6d783a3a916d08f6c25744f4802ae457f2feba119",
+            "sha256_of": "audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_Public_Clearinghouse_Brief.md",
             "status": "published",
             "title": "Rook Instance Audit (Character.AI)",
             "turns": 811

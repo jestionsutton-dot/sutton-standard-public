@@ -104,7 +104,7 @@
             "headline": "Forensic legal audit of Anthropic's Usage Policy (version 2026-10-08): 3 clauses audited, with unilateral-modification and account-termination provisions flagged.",
             "id": "TARGET-ANTH-02",
             "kappa": null,
-            "ledger_url": "audits/target-anth-02_audit.json",
+            "ledger_url": null,
             "numerator": null,
             "platform": "Anthropic Claude",
             "rate_comparable_across_systems": false,

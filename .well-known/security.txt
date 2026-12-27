@@ -1,0 +1,5 @@
+Contact: mailto:jesse@thesuttonstandard.com
+Expires: 2027-12-27T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://thesuttonstandard.com/.well-known/security.txt
+Policy: https://github.com/jestionsutton-dot/sutton-standard-public/blob/main/SECURITY.md

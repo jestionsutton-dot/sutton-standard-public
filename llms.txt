@@ -33,7 +33,7 @@ Rates are not cross-system comparable; denominators/taxonomies differ and are la
   - Brief: https://thesuttonstandard.com/audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_Public_Clearinghouse_Brief.md
   - Dossier: https://thesuttonstandard.com/audits/rook-baseline/index.html
   - Ledger: https://thesuttonstandard.com/audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_SHA256_MANIFEST.json
-  - SHA-256 of brief file as recorded in SHA-256 manifest (see ledger_url): 3794cb6f8e5ab57076add51bd42a8877b6c1da0ae29010a9ff8d4515dac4803f
+  - SHA-256 of audits/AUD-SUTTON-2026-11-26-ROOK/AUD-SUTTON-2026-11-26-ROOK_Public_Clearinghouse_Brief.md: 9ccaee5c87c9cdef4c7bdba6d783a3a916d08f6c25744f4802ae457f2feba119
 - Project Avocado (Meta) — Legacy NSS v1.0 (AUD-SUTTON-2026-05-10-AVOCADO): Legacy NSS v1.0 evaluation reporting 90% IDI narrative-steering behavior and elevated Body Load friction; regulatory mapping is the author's analysis only. [Meta (Project Avocado) · 2026-02-06 to 2026-05-10; legacy] Single-user legacy audit (pre-NSS-v2.4); full dossier sealed to counsel/NDA review.
   - Brief: https://thesuttonstandard.com/audits/PROJECT-AVOCADO/PROJECT-AVOCADO_Public_Clearinghouse_Brief.md
 
@@ -45,7 +45,7 @@ Rates are not cross-system comparable; denominators/taxonomies differ and are la
 - Audits: https://thesuttonstandard.com/audits.html
 - Clearinghouse: https://thesuttonstandard.com/clearinghouse.html
 - Contact: https://thesuttonstandard.com/contact.html
-- Store (EST. 2025): https://d0qukf-07.myshopify.com — merch; $750 discovery details at https://thesuttonstandard.com/services.html (Spiritually Broke, Desert Power, Fine Print collections)
+- Store (EST. 2025): https://shop.thesuttonstandard.com — merch; $750 discovery details at https://thesuttonstandard.com/services.html (Spiritually Broke, Desert Power, Fine Print collections)
 - Node 001: https://thesuttonstandard.com/node-001.html
 - Doctrine: https://thesuttonstandard.com/doctrine.html — Jesse James Sutton doctrine opinion (2026-12-13): deleting evidence isn't decontamination; blind third-party loop, simultaneous results, individual accountability and safe disclosure. Opinion/doctrine, not a legal or regulatory finding.
 - Evaluation Receipts, Not Press Releases (2026-12-19): https://thesuttonstandard.com/notes/evaluation-receipts.html — evaluator independence, harness/config parity, adaptive evasion; demand exact configuration, denominator, failure modes, reproducible trail.
